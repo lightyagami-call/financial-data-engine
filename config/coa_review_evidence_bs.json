@@ -1,0 +1,11 @@
+{
+  "coa_file": "config/coa/finch_000_bs_v1.json",
+  "version": "1.0.0-finch_000_bs",
+  "reviewed_by": "adesh",
+  "reviewed_at": "2026-11-04T14:29:17.438374+00:00",
+  "accounts_reviewed": 25,
+  "asset_accounts": 17,
+  "liability_equity_accounts": 8,
+  "issues": [],
+  "signoff": true
+}

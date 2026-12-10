@@ -1,0 +1,316 @@
+{
+  "version": "1.0.0",
+  "source": "FDE default startup SaaS CoA (synthetic-safe, generic)",
+  "accounts": [
+    {
+      "code": "1000",
+      "name": "Cash",
+      "aliases": [
+        "Checking",
+        "Cash and cash equivalents",
+        "Bank",
+        "Operating Account"
+      ],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "cash"
+    },
+    {
+      "code": "1100",
+      "name": "Accounts Receivable",
+      "aliases": [
+        "Accounts Receivable (A/R)",
+        "A/R",
+        "AR",
+        "Trade receivables"
+      ],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "1200",
+      "name": "Prepaid Expenses",
+      "aliases": [
+        "Prepaids",
+        "Prepaid"
+      ],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "1500",
+      "name": "Equipment",
+      "aliases": [
+        "Computer Equipment",
+        "Fixed Assets"
+      ],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "investing"
+    },
+    {
+      "code": "1510",
+      "name": "Accumulated Depreciation",
+      "aliases": [
+        "Accum. Depreciation"
+      ],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "contra",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "2000",
+      "name": "Accounts Payable",
+      "aliases": [
+        "Accounts Payable (A/P)",
+        "A/P",
+        "AP",
+        "Trade payables"
+      ],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "2100",
+      "name": "Deferred Revenue",
+      "aliases": [
+        "Unearned Revenue",
+        "Deferred Income"
+      ],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "2200",
+      "name": "Sales Tax Payable",
+      "aliases": [
+        "Sales Tax",
+        "VAT Payable",
+        "GST Payable"
+      ],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "2500",
+      "name": "Loans Payable",
+      "aliases": [
+        "Loan",
+        "Notes Payable",
+        "Term Loan"
+      ],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability",
+      "cash_flow_category": "financing"
+    },
+    {
+      "code": "3000",
+      "name": "Paid-in Capital",
+      "aliases": [
+        "Common Stock",
+        "Owner's Equity",
+        "Share Capital"
+      ],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "equity",
+      "cash_flow_category": "financing"
+    },
+    {
+      "code": "3100",
+      "name": "Retained Earnings",
+      "aliases": [
+        "Retained Earnings (Accumulated)"
+      ],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "equity",
+      "cash_flow_category": "none"
+    },
+    {
+      "code": "4000",
+      "name": "Revenue",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "4010",
+      "name": "Subscription Revenue",
+      "aliases": [
+        "Subscription Income",
+        "Sales:Subscriptions",
+        "SaaS Revenue"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue",
+      "parent_code": "4000"
+    },
+    {
+      "code": "4020",
+      "name": "Services Revenue",
+      "aliases": [
+        "Services Income",
+        "Professional Services Revenue"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue",
+      "parent_code": "4000"
+    },
+    {
+      "code": "5000",
+      "name": "Cost of Revenue",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "5010",
+      "name": "Cloud Hosting",
+      "aliases": [
+        "Hosting",
+        "AWS",
+        "Hosting & Infrastructure"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "5000"
+    },
+    {
+      "code": "5020",
+      "name": "Payment Processing Fees",
+      "aliases": [
+        "Merchant Fees",
+        "Stripe Fees",
+        "Processing Fees"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "5000"
+    },
+    {
+      "code": "6000",
+      "name": "Operating Expenses",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "6010",
+      "name": "Salaries & Wages",
+      "aliases": [
+        "Payroll Expenses",
+        "Payroll",
+        "Salaries"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "6000"
+    },
+    {
+      "code": "6020",
+      "name": "Rent",
+      "aliases": [
+        "Rent Expense",
+        "Office Rent"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "6000"
+    },
+    {
+      "code": "6030",
+      "name": "Software & Tools",
+      "aliases": [
+        "Software Subscriptions",
+        "SaaS Tools"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "6000"
+    },
+    {
+      "code": "6040",
+      "name": "Marketing & Advertising",
+      "aliases": [
+        "Marketing",
+        "Advertising"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "6000"
+    },
+    {
+      "code": "6050",
+      "name": "Professional Fees",
+      "aliases": [
+        "Legal & Accounting",
+        "Accounting Fees"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "6000"
+    },
+    {
+      "code": "6060",
+      "name": "Depreciation Expense",
+      "aliases": [
+        "Depreciation"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "6000"
+    },
+    {
+      "code": "6090",
+      "name": "Other Operating Expense",
+      "aliases": [
+        "Miscellaneous",
+        "Other Expenses"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense",
+      "parent_code": "6000"
+    },
+    {
+      "code": "7000",
+      "name": "Interest Expense",
+      "aliases": [
+        "Interest",
+        "Loan Interest"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    }
+  ],
+  "rules": []
+}

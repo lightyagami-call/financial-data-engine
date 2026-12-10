@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+demo_out/
+out_holdout_*/
+out_tune_*/
+*.zip
+.DS_Store

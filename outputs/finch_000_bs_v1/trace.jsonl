@@ -1,0 +1,10 @@
+{"event": "run_start", "run_id": "finch_000_bs_v1", "ts": "2026-11-04T13:58:01.234975+00:00"}
+{"event": "stage_start", "stage": "read", "ts": "2026-11-04T13:58:01.235078+00:00"}
+{"event": "stage_end", "stage": "read", "elapsed_ms": 8.01, "rows_in": 0, "rows_out": 33, "detail": {}, "ts": "2026-11-04T13:58:01.243092+00:00"}
+{"event": "stage_start", "stage": "clean", "ts": "2026-11-04T13:58:01.243173+00:00"}
+{"event": "stage_end", "stage": "clean", "elapsed_ms": 2.04, "rows_in": 33, "rows_out": 33, "detail": {"fixes": 0}, "ts": "2026-11-04T13:58:01.245214+00:00"}
+{"event": "stage_start", "stage": "map", "ts": "2026-11-04T13:58:01.247092+00:00"}
+{"event": "stage_end", "stage": "map", "elapsed_ms": 0.08, "rows_in": 33, "rows_out": 33, "detail": {}, "ts": "2026-11-04T13:58:01.247172+00:00"}
+{"event": "stage_start", "stage": "validate", "ts": "2026-11-04T13:58:01.247606+00:00"}
+{"event": "stage_end", "stage": "validate", "elapsed_ms": 46.38, "rows_in": 33, "rows_out": 33, "detail": {}, "ts": "2026-11-04T13:58:01.293995+00:00"}
+{"event": "run_end", "run_id": "finch_000_bs_v1", "elapsed_ms": 77.08, "gate": "PASS", "ts": "2026-11-04T13:58:01.312057+00:00"}

@@ -1,0 +1,8 @@
+{
+  "source": "Xero Demo Company (Global) - General Ledger Detail export, 1 Jan - 31 Dec 2026 (data 6 Jul - 16 Nov 2026)",
+  "provenance": "real_system_demo",
+  "note": "Real Xero export layout with fictional demo content. Independent numbers come from Xero's own Home screen (25 Nov 2026), not from this engine.",
+  "xero_ui": {"business_bank_balance": 7400.22, "invoices_owed_to_you": 9194.51, "bills_to_pay": 8386.76},
+  "file": {"data_lines": 465, "journals": 166, "accounts": 27, "footer_rows": 3, "total_debit": 111293.08, "total_credit": 111293.08},
+  "known_real_duplicate": ["567", "568"]
+}

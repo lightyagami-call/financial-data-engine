@@ -1,0 +1,233 @@
+{
+  "version": "1.0.0",
+  "source": "Xero Demo Company (Global) - authored from observed GL; needs accountant sign-off",
+  "accounts": [
+    {
+      "code": "1000",
+      "name": "Business Bank Account",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "cash"
+    },
+    {
+      "code": "1100",
+      "name": "Accounts Receivable",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "1200",
+      "name": "Inventory",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "1300",
+      "name": "Tracking Transfers",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "none"
+    },
+    {
+      "code": "1500",
+      "name": "Computer Equipment",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "investing"
+    },
+    {
+      "code": "1510",
+      "name": "Office Equipment",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset",
+      "cash_flow_category": "investing"
+    },
+    {
+      "code": "2000",
+      "name": "Accounts Payable",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "2200",
+      "name": "Sales Tax",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "2300",
+      "name": "Unpaid Expense Claims",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability",
+      "cash_flow_category": "operating"
+    },
+    {
+      "code": "3900",
+      "name": "Historical Adjustment",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "equity",
+      "cash_flow_category": "financing"
+    },
+    {
+      "code": "4000",
+      "name": "Sales",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue"
+    },
+    {
+      "code": "5000",
+      "name": "Purchases",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6010",
+      "name": "Advertising",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6020",
+      "name": "Bank Fees",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6030",
+      "name": "Cleaning",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6040",
+      "name": "Consulting & Accounting",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6050",
+      "name": "Entertainment",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6060",
+      "name": "Freight & Courier",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6070",
+      "name": "General Expenses",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6080",
+      "name": "Light, Power, Heating",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6090",
+      "name": "Motor Vehicle Expenses",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6100",
+      "name": "Office Expenses",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6110",
+      "name": "Printing & Stationery",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6120",
+      "name": "Rent",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6130",
+      "name": "Repairs and Maintenance",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6140",
+      "name": "Telephone & Internet",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6150",
+      "name": "Travel - National",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    }
+  ],
+  "rules": []
+}

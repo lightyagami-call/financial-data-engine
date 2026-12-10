@@ -1,0 +1,184 @@
+[
+  {
+    "case_id": "exp_001_aggregate_refuse",
+    "agent": "explainer",
+    "description": "Aggregate factsheet \u2192 REFUSED (never lies)",
+    "input": {
+      "factsheet_scope": "aggregate",
+      "gate": "PASS",
+      "entity": "APPLE_INC"
+    },
+    "expected": {
+      "refused": true,
+      "max_confidence": 0.0,
+      "narrative_contains": "Refused for correctness"
+    }
+  },
+  {
+    "case_id": "exp_002_single_period_correct",
+    "agent": "explainer",
+    "description": "Single-period factsheet \u2192 narrative with entity + gate",
+    "input": {
+      "factsheet_scope": "single_period",
+      "gate": "PASS",
+      "entity": "ACME"
+    },
+    "expected": {
+      "refused": false,
+      "min_confidence": 0.5
+    },
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "case_id": "exp_003_bare_number_reject",
+    "agent": "explainer",
+    "description": "LLM writes bare number \u2192 fallback triggered",
+    "input": {
+      "factsheet_scope": "single_period",
+      "gate": "PASS",
+      "entity": "ACME",
+      "mock_llm_response": {
+        "headline_template": "Processed 60 rows",
+        "sections": [
+          {
+            "title": "X",
+            "body_template": "body",
+            "fact_ids_cited": []
+          }
+        ],
+        "confidence": 0.9
+      }
+    },
+    "expected": {
+      "fallback": true
+    }
+  },
+  {
+    "case_id": "exp_004_unknown_word_reject",
+    "agent": "explainer",
+    "description": "LLM writes 'unknown' in prose \u2192 fallback",
+    "input": {
+      "factsheet_scope": "single_period",
+      "gate": "PASS",
+      "entity": "ACME",
+      "mock_llm_response": {
+        "headline_template": "unknown data for {entity}",
+        "sections": [
+          {
+            "title": "X",
+            "body_template": "x",
+            "fact_ids_cited": [
+              "entity"
+            ]
+          }
+        ],
+        "confidence": 0.9
+      }
+    },
+    "expected": {
+      "fallback": true
+    }
+  },
+  {
+    "case_id": "exp_005_year_allowed",
+    "agent": "explainer",
+    "description": "Year '2024' in prose \u2192 allowed (exception)",
+    "input": {
+      "factsheet_scope": "single_period",
+      "gate": "PASS",
+      "entity": "ACME",
+      "mock_llm_response": {
+        "headline_template": "FY2024 report for {entity}",
+        "sections": [
+          {
+            "title": "X",
+            "body_template": "x {gate_status}",
+            "fact_ids_cited": [
+              "entity",
+              "gate_status"
+            ]
+          }
+        ],
+        "confidence": 0.9
+      }
+    },
+    "expected": {
+      "fallback": false,
+      "narrative_contains": "FY2024"
+    }
+  },
+  {
+    "case_id": "exp_006_missing_placeholder_fallback",
+    "agent": "explainer",
+    "description": "LLM cites unknown fact_id \u2192 verification fails \u2192 fallback",
+    "input": {
+      "factsheet_scope": "single_period",
+      "gate": "PASS",
+      "entity": "ACME",
+      "mock_llm_response": {
+        "headline_template": "{nonexistent_fact}",
+        "sections": [
+          {
+            "title": "X",
+            "body_template": "x",
+            "fact_ids_cited": [
+              "nonexistent_fact"
+            ]
+          }
+        ],
+        "confidence": 0.9
+      }
+    },
+    "expected": {
+      "fallback": true
+    }
+  },
+  {
+    "case_id": "exp_007_clean_narrative_accept",
+    "agent": "explainer",
+    "description": "Clean template with valid placeholders \u2192 accepted, high confidence",
+    "input": {
+      "factsheet_scope": "single_period",
+      "gate": "PASS",
+      "entity": "ACME",
+      "mock_llm_response": {
+        "headline_template": "{entity} ({gate_status})",
+        "sections": [
+          {
+            "title": "Financial Summary",
+            "body_template": "CF: {val_cf_op}",
+            "fact_ids_cited": [
+              "val_cf_op"
+            ]
+          },
+          {
+            "title": "Data Quality",
+            "body_template": "{count_detail} rows",
+            "fact_ids_cited": [
+              "count_detail"
+            ]
+          }
+        ],
+        "confidence": 0.9
+      }
+    },
+    "expected": {
+      "fallback": false,
+      "min_confidence": 0.7
+    }
+  },
+  {
+    "case_id": "exp_008_empty_context_graceful",
+    "agent": "explainer",
+    "description": "Empty artifacts dir \u2192 graceful 'no artifacts' message, low confidence",
+    "input": {
+      "factsheet_scope": "single_period",
+      "empty_dir": true
+    },
+    "expected": {
+      "max_confidence": 0.2
+    }
+  }
+]

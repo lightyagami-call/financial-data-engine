@@ -1,0 +1,51 @@
+{
+  "week": 4,
+  "date": "2026-11-10",
+  "total_cases": 38,
+  "total_passed": 38,
+  "accuracy": 1.0,
+  "total_cost_usd": 0.003907,
+  "total_latency_ms": 111119.36,
+  "per_agent": {
+    "explainer": {
+      "passed": 8,
+      "total": 8,
+      "accuracy": 1.0,
+      "cost_usd": 0.000147,
+      "latency_ms": 17907.2,
+      "deterministic": false
+    },
+    "triage": {
+      "passed": 8,
+      "total": 8,
+      "accuracy": 1.0,
+      "cost_usd": 0.0002,
+      "latency_ms": 3886.5,
+      "deterministic": false
+    },
+    "coa_drafter": {
+      "passed": 8,
+      "total": 8,
+      "accuracy": 1.0,
+      "cost_usd": 0.003,
+      "latency_ms": 34877.9,
+      "deterministic": false
+    },
+    "diagnostician": {
+      "passed": 6,
+      "total": 6,
+      "accuracy": 1.0,
+      "cost_usd": 0.000559,
+      "latency_ms": 54420.7,
+      "deterministic": false
+    },
+    "guardian": {
+      "passed": 8,
+      "total": 8,
+      "accuracy": 1.0,
+      "cost_usd": 0.0,
+      "latency_ms": 27.0,
+      "deterministic": true
+    }
+  }
+}

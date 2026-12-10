@@ -1,0 +1,92 @@
+{
+  "checks_passed": {
+    "assets_eq_liabilities_plus_equity": true,
+    "cash_flow_fully_classified": true,
+    "cash_flow_ties_to_cash_movement": true,
+    "derived_ties_to_supplied": true,
+    "hierarchy_valid": true,
+    "ledger_has_rows": true,
+    "no_duplicate_entries": false,
+    "no_silent_drops": true,
+    "tb_debits_equal_credits": true
+  },
+  "coa_version": "1.0.0",
+  "contract_version": "1.2.0",
+  "control_totals": [
+    {
+      "actual": 11129308.0,
+      "expected": 11129308.0,
+      "name": "total_debits_equal_total_credits",
+      "passed": true
+    }
+  ],
+  "currency": "USD",
+  "data_provenance": "real_system_demo",
+  "engine_version": "0.2.0",
+  "entity": "XERO_DEMO_GLOBAL",
+  "extensions": {
+    "gl": {
+      "duplicate_entry_groups": 1,
+      "entry_count": 166,
+      "hierarchy_issues": [],
+      "identity": {
+        "assets": 2129301,
+        "diff": 0,
+        "equity": 1236771,
+        "liabilities": 892530,
+        "period": "2026-11-30"
+      },
+      "journal_line_count": 465,
+      "lost_entries_at_read": 0,
+      "multi_date_entries": 0,
+      "quarantined_entries": 0,
+      "reader": {
+        "forward_filled_lines": 0,
+        "layout": "debit_credit",
+        "rejected_rows": 0,
+        "skipped_blank_rows": 0,
+        "skipped_total_rows": 3,
+        "skipped_zero_lines": 0
+      },
+      "statement_issues": [],
+      "tb_balance_check": {
+        "bad_periods": [],
+        "balanced": true,
+        "credits": 11129308,
+        "debits": 11129308
+      },
+      "tie_to_supplied": null
+    }
+  },
+  "gate": "PASS_WITH_WARNINGS",
+  "grain": "journal_line",
+  "input_hash": "122090ec6d48ccf2263aaa62adf49f4623ab6a12fc3167a60eaddcb1a4c5315b",
+  "paths": {
+    "balance_sheet": "corpus/real_system_demo/runs/xero_demo_gl/balance_sheet.parquet",
+    "cash_flow": "corpus/real_system_demo/runs/xero_demo_gl/cash_flow.parquet",
+    "journal": "corpus/real_system_demo/runs/xero_demo_gl/journal.parquet",
+    "pnl": "corpus/real_system_demo/runs/xero_demo_gl/pnl.parquet",
+    "quarantine": "corpus/real_system_demo/runs/xero_demo_gl/quarantine.parquet",
+    "recipe": "corpus/real_system_demo/runs/xero_demo_gl/recipe.json",
+    "trial_balance": "corpus/real_system_demo/runs/xero_demo_gl/trial_balance.parquet"
+  },
+  "period_basis": "per_row",
+  "period_range": [
+    "2026-07-06",
+    "2026-11-16"
+  ],
+  "recipe_hash": "23dd18644a8dd10dcb8c958a5aeba2b26be01b69dc2a2beb02c382cf885939de",
+  "row_counts": {
+    "detail": 465,
+    "entries": 166,
+    "quarantined": 0,
+    "quarantined_entries": 0,
+    "raw": 473
+  },
+  "run_id": "xero_demo_gl",
+  "sign_audit": {},
+  "sign_policy": null,
+  "source_type": "tb",
+  "supersedes_run_id": null,
+  "unit_scale": 1
+}

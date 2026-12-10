@@ -1,0 +1,37 @@
+{
+  "checks_passed": {
+    "all_labels_resolved": true,
+    "ledger_has_rows": true,
+    "no_silent_drops": true,
+    "quarantine_below_threshold": true
+  },
+  "coa_version": "1.0.0",
+  "contract_version": "1.0.0",
+  "control_totals": [],
+  "data_provenance": "real_anonymized",
+  "engine_version": "0.1.0",
+  "grain": "ledger_line",
+  "input_hash": "f01ca7d09c4912e2211d0fee1c972c82e60110b0f30b4cbb46b7ecf675d8c49c",
+  "paths": {
+    "cell_fixes": "outputs/apple_cf_v1/cell_fixes.parquet",
+    "ledger": "outputs/apple_cf_v1/ledger.parquet",
+    "quarantine": "outputs/apple_cf_v1/quarantine.parquet",
+    "recipe": "outputs/apple_cf_v1/recipe.json"
+  },
+  "period_range": [
+    "2025-09-30",
+    "2025-09-30"
+  ],
+  "recipe_hash": "80413168fc33b1f66dc52356956972d9e8d35170aa0bec0ed08f84ca36b9f64d",
+  "row_counts": {
+    "blank": 0,
+    "detail": 60,
+    "quarantined": 0,
+    "raw": 61,
+    "title": 0,
+    "total": 0
+  },
+  "run_id": "apple_cf_v1",
+  "source_type": "pnl",
+  "supersedes_run_id": null
+}

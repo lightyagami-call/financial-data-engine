@@ -1,0 +1,405 @@
+month,line_code,line_item,section,amount_usd_minor,row_uid
+2022-01,NI,Net Income,Operating,-480467,CASH_FLOW-00000001
+2022-01,DEPR,Depreciation Add-back,Operating,10000,CASH_FLOW-00000002
+2022-01,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000003
+2022-01,D_TAX,Change in Sales Tax Payable,Operating,844,CASH_FLOW-00000004
+2022-01,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000005
+2022-01,CFO,Cash Flow from Operating Activities,Subtotal,-469623,CASH_FLOW-00000006
+2022-01,CFI,Capital Expenditures,Investing,-300000,CASH_FLOW-00000007
+2022-01,CFF,Equity Financing,Financing,50000000,CASH_FLOW-00000008
+FY22-Q1,NET_CF,Net Change in Cash,Total,49230377,CASH_FLOW-00000009
+2022-01,BEG_CASH,Beginning Cash,Reconciliation,0,CASH_FLOW-00000010
+2022-01,END_CASH,Ending Cash,Reconciliation,49230377,CASH_FLOW-00000011
+2022-02,NI,Net Income,Operating,-461926,CASH_FLOW-00000012
+2022-02,DEPR,Depreciation Add-back,Operating,10100,CASH_FLOW-00000013
+2022-02,D_AR,Change in Accounts Receivable,Operating,inf,CASH_FLOW-00000014
+2022-02,D_TAX,Change in Sales Tax Payable,Operating,828,CASH_FLOW-00000015
+2022-02,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000016
+2022-02,CFO,Cash Flow from Operating Activities,Subtotal,"-4560,67",CASH_FLOW-00000017
+2022-02,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000018
+2022-02,CFF,Equity Financing,Financing,0,CASH_FLOW-00000019
+2022-02,NET_CF,Net Change in Cash,Total,-456067,CASH_FLOW-00000020
+2022-02,BEG_CASH,Beginning Cash,Reconciliation,49230377,CASH_FLOW-00000021
+2022-02,END_CASH,Ending Cash,Reconciliation,48774310,CASH_FLOW-00000022
+2022-03,NI,Net Income,Operating,-492469,CASH_FLOW-00000023
+FY22-Q1,DEPR,Depreciation Add-back,Operating,10000,CASH_FLOW-00000024
+2022-03,D_AR,Change in Accounts Receivable,Operating,4969,CASH_FLOW-00000025
+2022-03,D_TAX,Change in Sales Tax Payable,Operating,477,CASH_FLOW-00000026
+2022-03,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000027
+2022-03,CFO,Cash Flow from Operating Activities,Subtotal,-477023,CASH_FLOW-00000028
+2022-03,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000029
+2022-03,CFI,Capital Expenditures,Investing,0,CASH_FLOW-DUP-00000029
+2022-03,CFF,Equity Financing,Financing,0,CASH_FLOW-00000030
+2022-03,NET_CF,Net Change in Cash,Total,-477023,CASH_FLOW-00000031
+2022-03,BEG_CASH,Beginning Cash,Reconciliation,48774310,CASH_FLOW-00000032
+2022-03,END_CASH,Ending Cash,Reconciliation,48297287,CASH_FLOW-00000033
+2022-04,NI,Net Income,Operating,NaN,CASH_FLOW-00000034
+2022-04,DEPR,Depreciation Add-back,Operating,10000,CASH_FLOW-00000035
+2022-04,D_AR,Change in Accounts Receivable,Operating,-38428,CASH_FLOW-00000036
+2022-04,D_TAX,Change in Sales Tax Payable,Operating,7242,CASH_FLOW-00000037
+2022-04,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000038
+2022-04,CFO,Cash Flow from Operating Activities,Subtotal,-482790,CASH_FLOW-00000039
+2022-04,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000040
+2022-04,CFF,Equity Financing,Financing,0,CASH_FLOW-00000041
+2022-04,NET_CF,Net Change in Cash,Total,-482790,CASH_FLOW-00000042
+2022-04,BEG_CASH,Beginning Cash,Reconciliation,48297287,CASH_FLOW-00000043
+2022-04,END_CASH,Ending Cash,Reconciliation,47814497,CASH_FLOW-00000044
+2022-05,NI,Net Income,Operating,-466196,CASH_FLOW-00000045
+2022-05,DEPR,Depreciation Add-back,Operating,10000,CASH_FLOW-00000046
+2022-05,D_AR,Change in Accounts Receivable,Operating,38428,CASH_FLOW-00000047
+2022-05,D_TAX,Change in Sales Tax Payable,Operating,8744,CASH_FLOW-00000048
+2022-05,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000049
+2022-05,CFO,Cash Flow from Operating Activities,Subtotal,-409024,CASH_FLOW-00000050
+2022-05,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000051
+2022-05,CFF,Equity Financing,Financing,0,CASH_FLOW-00000052
+2022-05,NET_CF,Net Change in Cash,Total,-409024,CASH_FLOW-00000053
+2022-05,BEG_CASH,Beginning Cash,Reconciliation,47814497,CASH_FLOW-00000054
+2022-05,END_CASH,Ending Cash,Reconciliation,47405473,CASH_FLOW-00000055
+2022-06,NI,Net Income,Operating,-464029,CASH_FLOW-00000056
+2022-06,DEPR,Depreciation Add-back,Operating,"10,000",CASH_FLOW-00000057
+2022-06,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000058
+2022-06,D_TAX,Change in Sales Tax Payable,Operating,8767,CASH_FLOW-00000059
+2022-06,D_DEF,Change in Deferred Revenue,Operating,	 0  ,CASH_FLOW-00000060
+2022-06,CFO,Cash Flow from Operating Activities,Subtotal,$-4452.62,CASH_FLOW-00000061
+2022-06,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000062
+2022-06,CFF,Equity Financing,Financing,0,CASH_FLOW-00000063
+2022-06,NET_CF,Net Change in Cash,Total,-445262,CASH_FLOW-00000064
+2022-06,BEG_CASH,Beginning Cash,Reconciliation,47405473,CASH_FLOW-00000065
+2022-06,END_CASH,Ending Cash,Reconciliation,46960211,CASH_FLOW-00000066
+2022-07,NI,Net Income,Operating,-412810,CASH_FLOW-00000067
+2022-07,DEPR,Depreciation Add-back,Operating,15000,CASH_FLOW-00000068
+2022-07,D_AR,Change in Accounts Receivable,Operating,-4975,CASH_FLOW-00000069
+2022-07,D_TAX,Change in Sales Tax Payable,Operating,8760,CASH_FLOW-00000070
+2022-07,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000071
+2022-07,CFO,Cash Flow from Operating Activities,Subtotal,-394025,CASH_FLOW-00000072
+2022-07,CFI,Capital Expenditures,Investing,-300000,CASH_FLOW-00000073
+2022-07,CFF,Equity Financing,Financing,0,CASH_FLOW-00000074
+2022-07,NET_CF,Net Change in Cash,Total,-694025,CASH_FLOW-00000075
+2022-07,BEG_CASH,Beginning Cash,Reconciliation,46960211,CASH_FLOW-00000076
+2022-07,END_CASH,Ending Cash,Reconciliation,46266186,CASH_FLOW-00000077
+2022-08,NI,Net Income,Operating,-472574,CASH_FLOW-00000078
+2022-08,DEPR,Depreciation Add-back,Operating,14583,CASH_FLOW-00000079
+2022-08,D_AR,Change in Accounts Receivable,Operating,1900,CASH_FLOW-00000080
+2022-08,D_TAX,Change in Sales Tax Payable,Operating,8374,CASH_FLOW-00000081
+2022-08,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000082
+2022-08,CFO,Cash Flow from Operating Activities,Subtotal,-447717,CASH_FLOW-00000083
+2022-08,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000084
+2022-08,CFF,Equity Financing,Financing,0,CASH_FLOW-00000085
+2022-08,NET_CF,Net Change in Cash,Total,-447717,CASH_FLOW-00000086
+2022-08,BEG_CASH,Beginning Cash,Reconciliation,	 46266186  ,CASH_FLOW-00000087
+2022-08,END_CASH,Ending Cash,Reconciliation,45818469,CASH_FLOW-00000088
+2022-09,NI,Net Income,Operating,-438819,CASH_FLOW-00000089
+2022-09,DEPR,Depreciation Add-back,Operating,14178,CASH_FLOW-00000090
+2022-09,D_AR,Change in Accounts Receivable,Operating,-49591,CASH_FLOW-00000091
+2022-09,D_TAX,Change in Sales Tax Payable,Operating,8349,CASH_FLOW-00000092
+2022-09,D_DEF,Change in Deferred Revenue,Operating,	 0  ,CASH_FLOW-00000093
+2022-09,CFO,Cash Flow from Operating Activities,Subtotal,-466384,CASH_FLOW-00000094
+2022-09,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000095
+2022-09,CFF,Equity Financing,Financing,0,CASH_FLOW-00000096
+2022-09,NET_CF,Net Change in Cash,Total,-466384,CASH_FLOW-00000097
+2022-09,BEG_CASH,Beginning Cash,Reconciliation,45818469,CASH_FLOW-00000098
+2022-09,END_CASH,Ending Cash,Reconciliation,45352085,CASH_FLOW-00000099
+2022-10,NI,Net Income,Operating,-463812,CASH_FLOW-00000100
+2022-10,DEPR,Depreciation Add-back,Operating,13784,CASH_FLOW-00000101
+2022-10,D_AR,Change in Accounts Receivable,Operating,50092,CASH_FLOW-00000102
+2022-10,D_TAX,Change in Sales Tax Payable,Operating,7552,CASH_FLOW-00000103
+2022-10,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000104
+2022-10,CFO,Cash Flow from Operating Activities,Subtotal,-392384,CASH_FLOW-00000105
+2022-10,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000106
+2022-10,CFF,Equity Financing,Financing,0,CASH_FLOW-00000107
+2022-10,NET_CF,Net Change in Cash,Total,-392384,CASH_FLOW-00000108
+2022-10,BEG_CASH,Beginning Cash,Reconciliation,45352085,CASH_FLOW-00000109
+2022-10,END_CASH,Ending Cash,Reconciliation,44959701,CASH_FLOW-00000110
+2022-11,NI,Net Income,Operating,-416512,CASH_FLOW-00000111
+2022-11,DEPR,Depreciation Add-back,Operating,13402,CASH_FLOW-00000112
+2022-11,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000113
+2022-11,D_TAX,Change in Sales Tax Payable,Operating,7515,CASH_FLOW-00000114
+2022-11,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000115
+2022-11,CFO,Cash Flow from Operating Activities,Subtotal,-395595,CASH_FLOW-00000116
+2022-11,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000117
+2022-11,CFF,Equity Financing,Financing,0,CASH_FLOW-00000118
+2022-11,NET_CF,Net Change in Cash,Total,-395595,CASH_FLOW-00000119
+2022-11,BEG_CASH,Beginning Cash,Reconciliation,44959701,CASH_FLOW-00000120
+2022-11,END_CASH,Ending Cash,Reconciliation,44564106,CASH_FLOW-00000121
+2022-12,NI,Net Income,Operating,$-4496.68,CASH_FLOW-00000122
+2022-12,DEPR,Depreciation Add-back,Operating,13029,CASH_FLOW-00000123
+2022-12,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000124
+2022-12,D_TAX,Change in Sales Tax Payable,Operating,7571,CASH_FLOW-00000125
+2022-12,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000126
+2022-12,CFO,Cash Flow from Operating Activities,Subtotal,"-429,068",CASH_FLOW-00000127
+2022-12,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000128
+2022-12,CFF,Equity Financing,Financing,0,CASH_FLOW-00000129
+2022-12,NET_CF,Net Change in Cash,Total,-429068,CASH_FLOW-00000130
+2022-12,BEG_CASH,Beginning Cash,Reconciliation,"44,564,106",CASH_FLOW-00000131
+2022-12,END_CASH,Ending Cash,Reconciliation,	 44135038  ,CASH_FLOW-00000132
+2023-01,NI,Net Income,Operating,-451364,CASH_FLOW-00000133
+2023-01,DEPR,Depreciation Add-back,Operating,21001,CASH_FLOW-00000134
+2023-01,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000135
+2023-01,D_TAX,Change in Sales Tax Payable,Operating,	 7495  ,CASH_FLOW-00000136
+2023-01,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000137
+2023-01,CFO,Cash Flow from Operating Activities,Subtotal,-422868,CASH_FLOW-00000138
+2023-01,CFI,Capital Expenditures,Investing,-300000,CASH_FLOW-00000139
+2023-01,CFF,Equity Financing,Financing,150000000,CASH_FLOW-00000140
+2023-01,NET_CF,Net Change in Cash,Total,149277132,CASH_FLOW-00000141
+2023-01,BEG_CASH,Beginning Cash,Reconciliation,44135038,CASH_FLOW-00000142
+2023-01,END_CASH,Ending Cash,Reconciliation,193412170,CASH_FLOW-00000143
+2023-02,NI,Net Income,Operating,-422127,CASH_FLOW-00000144
+2023-02,DEPR,Depreciation Add-back,Operating,20417,CASH_FLOW-00000145
+2023-02,D_AR,Change in Accounts Receivable,Operating,-45370,CASH_FLOW-00000146
+2023-02,D_TAX,Change in Sales Tax Payable,Operating,7562,CASH_FLOW-00000147
+2023-02,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000148
+2023-02,CFO,Cash Flow from Operating Activities,Subtotal,-439518,CASH_FLOW-00000149
+2023-02,CFO,Cash Flow from Operating Activities,Subtotal,-439418,CASH_FLOW-DUP-00000149
+2023-02,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000150
+2023-02,CFF,Equity Financing,Financing,0,CASH_FLOW-00000151
+2023-02,NET_CF,Net Change in Cash,Total,-439518,CASH_FLOW-00000152
+2023-02,BEG_CASH,Beginning Cash,Reconciliation,193412170,CASH_FLOW-00000153
+2023-02,END_CASH,Ending Cash,Reconciliation,$1929726.52,CASH_FLOW-00000154
+2023-03,NI,Net Income,Operating,-422619,CASH_FLOW-00000155
+2023-03,DEPR,Depreciation Add-back,Operating,19850,CASH_FLOW-00000156
+2023-03,D_AR,Change in Accounts Receivable,Operating,36634,CASH_FLOW-00000157
+2023-03,D_TAX,Change in Sales Tax Payable,Operating,"75,83",CASH_FLOW-00000158
+2023-03,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000159
+2023-03,CFO,Cash Flow from Operating Activities,Subtotal,-358915,CASH_FLOW-00000160
+2023-03,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000161
+2023-03,CFF,Equity Financing,Financing,0,CASH_FLOW-00000162
+2023-03,NET_CF,Net Change in Cash,Total,-358915,CASH_FLOW-00000163
+2023-03,BEG_CASH,Beginning Cash,Reconciliation,192972652,CASH_FLOW-00000164
+2023-03,END_CASH,Ending Cash,Reconciliation,192613737,CASH_FLOW-00000165
+2023-04,NI,Net Income,Operating,-459012,CASH_FLOW-00000166
+2023-04,DEPR,Depreciation Add-back,Operating,19299,CASH_FLOW-00000167
+2023-04,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000168
+2023-04,D_TAX,Change in Sales Tax Payable,Operating,7662,CASH_FLOW-00000169
+2023-04,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000170
+2023-04,CFO,Cash Flow from Operating Activities,Subtotal,$-4320.51,CASH_FLOW-00000171
+2023-04,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000172
+2023-04,CFF,Equity Financing,Financing,0,CASH_FLOW-00000173
+2023-04,NET_CF,Net Change in Cash,Total,-432051,CASH_FLOW-00000174
+2023-04,BEG_CASH,Beginning Cash,Reconciliation,	 192613737  ,CASH_FLOW-00000175
+2023-04,END_CASH,Ending Cash,Reconciliation,192181686,CASH_FLOW-00000176
+2023-05,NI,Net Income,Operating,8433,CASH_FLOW-00000177
+2023-05,DEPR,Depreciation Add-back,Operating,18763,CASH_FLOW-00000178
+2023-05,D_AR,Change in Accounts Receivable,Operating,-575230,CASH_FLOW-00000179
+2023-05,D_TAX,Change in Sales Tax Payable,Operating,51651,CASH_FLOW-00000180
+2023-05,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000181
+2023-05,CFO,Cash Flow from Operating Activities,Subtotal,-496383,CASH_FLOW-00000182
+2023-05,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000183
+2023-05,CFF,Equity Financing,Financing,0,CASH_FLOW-00000184
+2023-05,NET_CF,Net Change in Cash,Total,$-4963.83,CASH_FLOW-00000185
+2023-05,BEG_CASH,Beginning Cash,Reconciliation,192181686,CASH_FLOW-00000186
+2023-05,END_CASH,Ending Cash,Reconciliation,191685303,CASH_FLOW-00000187
+2023-06,NI,Net Income,Operating,-56857,CASH_FLOW-00000188
+2023-06,DEPR,Depreciation Add-back,Operating,"18,242",CASH_FLOW-00000189
+2023-06,D_AR,Change in Accounts Receivable,Operating,520824,CASH_FLOW-00000190
+2023-06,D_TAX,Change in Sales Tax Payable,Operating,51308,CASH_FLOW-00000191
+2023-06,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000192
+2023-06,CFO,Cash Flow from Operating Activities,Subtotal,532943,CASH_FLOW-00000193
+2023-06,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000194
+2023-06,CFF,Equity Financing,Financing,0,CASH_FLOW-00000195
+2023-06,NET_CF,Net Change in Cash,Total,532943,CASH_FLOW-00000196
+2023-06,BEG_CASH,Beginning Cash,Reconciliation,191685303,CASH_FLOW-00000197
+2023-06,END_CASH,Ending Cash,Reconciliation,192218246,CASH_FLOW-00000198
+2023-07,NI,Net Income,Operating,45960 ,CASH_FLOW-00000199
+2023-07,DEPR,Depreciation Add-back,Operating,26068,CASH_FLOW-00000200
+2023-07,D_AR,Change in Accounts Receivable,Operating,34216,CASH_FLOW-00000201
+2023-07,D_TAX,Change in Sales Tax Payable,Operating,50417,CASH_FLOW-00000202
+2023-07,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000203
+2023-07,CFO,Cash Flow from Operating Activities,Subtotal,156661,CASH_FLOW-00000204
+2023-07,CFI,Capital Expenditures,Investing,-300000,CASH_FLOW-00000205
+2023-07,CFF,Equity Financing,Financing,0,CASH_FLOW-00000206
+2023-07,NET_CF,Net Change in Cash,Total,-143339,CASH_FLOW-00000207
+2023-07,BEG_CASH,Beginning Cash,Reconciliation,192218246,CASH_FLOW-00000208
+2023-07,END_CASH,Ending Cash,Reconciliation,192074907,CASH_FLOW-00000209
+2023-08,NI,Net Income,Operating,"-0,77",CASH_FLOW-00000210
+2023-08,DEPR,Depreciation Add-back,Operating,25344,CASH_FLOW-00000211
+2023-08,D_AR,Change in Accounts Receivable,Operating,-555040,CASH_FLOW-00000212
+2023-08,D_TAX,Change in Sales Tax Payable,Operating,50328,CASH_FLOW-00000213
+2023-08,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000214
+2023-08,CFO,Cash Flow from Operating Activities,Subtotal,-479445,CASH_FLOW-00000215
+2023-08,CFO,Cash Flow from Operating Activities,Subtotal,-479445,CASH_FLOW-DUP-00000215
+2023-08,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000216
+2023-08,CFF,Equity Financing,Financing,inf,CASH_FLOW-00000217
+2023-08,NET_CF,Net Change in Cash,Total,-479445,CASH_FLOW-00000218
+2023-08,BEG_CASH,Beginning Cash,Reconciliation,192074907,CASH_FLOW-00000219
+2023-08,END_CASH,Ending Cash,Reconciliation,191595462,CASH_FLOW-00000220
+2023-09,NI,Net Income,Operating,35506,CASH_FLOW-00000221
+2023-09,DEPR,Depreciation Add-back,Operating,24640,CASH_FLOW-00000222
+2023-09,D_AR,Change in Accounts Receivable,Operating,-13379,CASH_FLOW-00000223
+2023-09,D_TAX,Change in Sales Tax Payable,Operating,50720,CASH_FLOW-00000224
+2023-09,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000225
+2023-09,CFO,Cash Flow from Operating Activities,Subtotal,97487,CASH_FLOW-00000226
+2023-09,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000227
+2023-09,CFF,Equity Financing,Financing,"0,00",CASH_FLOW-00000228
+2023-09,NET_CF,Net Change in Cash,Total,"97,487",CASH_FLOW-00000229
+2023-09,BEG_CASH,Beginning Cash,Reconciliation,191595462,CASH_FLOW-00000230
+2023-09,END_CASH,Ending Cash,Reconciliation,191692949,CASH_FLOW-00000231
+2023-10,NI,Net Income,Operating,10251,CASH_FLOW-00000232
+2023-10,DEPR,Depreciation Add-back,Operating,23956,CASH_FLOW-00000233
+2023-10,D_AR,Change in Accounts Receivable,Operating,-419349,CASH_FLOW-00000234
+2023-10,D_TAX,Change in Sales Tax Payable,Operating,50795,CASH_FLOW-00000235
+2023-10,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000236
+2023-10,CFO,Cash Flow from Operating Activities,Subtotal,-334347,CASH_FLOW-00000237
+2023-10,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000238
+2023-10,CFF,Equity Financing,Financing,0,CASH_FLOW-00000239
+2023-10,NET_CF,Net Change in Cash,Total,-334347,CASH_FLOW-00000240
+2023-10,BEG_CASH,Beginning Cash,Reconciliation,191692949,CASH_FLOW-00000241
+2023-10,END_CASH,Ending Cash,Reconciliation,191358602,CASH_FLOW-00000242
+2023-11,NI,Net Income,Operating,-159,CASH_FLOW-00000243
+2023-11,DEPR,Depreciation Add-back,Operating,23290,CASH_FLOW-00000244
+2023-11,D_AR,Change in Accounts Receivable,Operating,53200,CASH_FLOW-00000245
+2023-11,D_TAX,Change in Sales Tax Payable,Operating,50745,CASH_FLOW-00000246
+2023-11,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000247
+2023-11,CFO,Cash Flow from Operating Activities,Subtotal,	 127076  ,CASH_FLOW-00000248
+2023-11,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000249
+2023-11,CFF,Equity Financing,Financing,0,CASH_FLOW-00000250
+2023-11,NET_CF,Net Change in Cash,Total,127076,CASH_FLOW-00000251
+2023-11,BEG_CASH,Beginning Cash,Reconciliation,191358602,CASH_FLOW-00000252
+2023-11,END_CASH,Ending Cash,Reconciliation,191485678,CASH_FLOW-00000253
+2023-12,NI,Net Income,Operating,-105396,CASH_FLOW-00000254
+2023-12,DEPR,Depreciation Add-back,Operating,22643,CASH_FLOW-00000255
+2023-12,D_AR,Change in Accounts Receivable,Operating,-17116,CASH_FLOW-00000256
+2023-12,D_TAX,Change in Sales Tax Payable,Operating,39591,CASH_FLOW-00000257
+2023-12,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000258
+2023-12,CFO,Cash Flow from Operating Activities,Subtotal,-60451,CASH_FLOW-00000259
+2023-12,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000260
+2023-12,CFF,Equity Financing,Financing,0,CASH_FLOW-00000261
+2023-12,NET_CF,Net Change in Cash,Total,-60451,CASH_FLOW-00000262
+2023-12,BEG_CASH,Beginning Cash,Reconciliation,"191,485,678",CASH_FLOW-00000263
+2023-12,END_CASH,Ending Cash,Reconciliation,-191425227,CASH_FLOW-00000264
+2024-01,NI,Net Income,Operating,$135.05,CASH_FLOW-00000265
+2024-01,DEPR,Depreciation Add-back,Operating,	 30348  ,CASH_FLOW-00000266
+2024-01,D_AR,Change in Accounts Receivable,Operating,$-259.02,CASH_FLOW-00000267
+2024-01,D_TAX,Change in Sales Tax Payable,Operating,"50,662",CASH_FLOW-00000268
+2024-01,D_DEF,Change in Deferred Revenue,Operating,"0,00",CASH_FLOW-00000269
+2024-01,CFO,Cash Flow from Operating Activities,Subtotal,	 68613  ,CASH_FLOW-00000270
+2024-01,CFI,Capital Expenditures,Investing,	 -300000  ,CASH_FLOW-00000271
+2024-01,CFF,Equity Financing,Financing,(100),CASH_FLOW-00000272
+FY24-Q1,NET_CF,Net Change in Cash,Total,-231387,CASH_FLOW-00000273
+2024-01,BEG_CASH,Beginning Cash,Reconciliation,$1914252.27,CASH_FLOW-00000274
+2024-01,END_CASH,Ending Cash,Reconciliation,"(191,193,840)",CASH_FLOW-00000275
+2024-02,NI,Net Income,Operating,$-36.88,CASH_FLOW-00000276
+2024-02,DEPR,Depreciation Add-back,Operating,$295.05,CASH_FLOW-00000277
+2024-02,D_AR,Change in Accounts Receivable,Operating,396811,CASH_FLOW-00000278
+2024-02,D_TAX,Change in Sales Tax Payable,Operating,null,CASH_FLOW-00000279
+2024-02,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000280
+2024-02,CFO,Cash Flow from Operating Activities,Subtotal,-320376,CASH_FLOW-00000281
+2024-02,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000282
+2024-02,CFF,Equity Financing,Financing,0,CASH_FLOW-00000283
+2024-02,NET_CF,Net Change in Cash,Total,-320376,CASH_FLOW-00000284
+2024-02,BEG_CASH,Beginning Cash,Reconciliation,191193840,CASH_FLOW-00000285
+2024-02,END_CASH,Ending Cash,Reconciliation,"190,873,464",CASH_FLOW-00000286
+2024-03,NI,Net Income,Operating,null,CASH_FLOW-00000287
+2024-03,DEPR,Depreciation Add-back,Operating,28685,CASH_FLOW-00000288
+2024-03,D_AR,Change in Accounts Receivable,Operating,-16292,CASH_FLOW-00000289
+2024-03,D_TAX,Change in Sales Tax Payable,Operating,55465,CASH_FLOW-00000290
+2024-03,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000291
+2024-03,CFO,Cash Flow from Operating Activities,Subtotal,78509,CASH_FLOW-00000292
+2024-03,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000293
+2024-03,CFF,Equity Financing,Financing,0,CASH_FLOW-00000294
+2024-03,NET_CF,Net Change in Cash,Total,78509,CASH_FLOW-00000295
+2024-03,NET_CF,Net Change in Cash,Total,78609,CASH_FLOW-DUP-00000295
+2024-03,BEG_CASH,Beginning Cash,Reconciliation,190873464,CASH_FLOW-00000296
+2024-03,END_CASH,Ending Cash,Reconciliation,190951973,CASH_FLOW-00000297
+2024-04,NI,Net Income,Operating,-360,CASH_FLOW-00000298
+2024-04,DEPR,Depreciation Add-back,Operating,27888,CASH_FLOW-00000299
+2024-04,D_AR,Change in Accounts Receivable,Operating,55206,CASH_FLOW-00000300
+2024-04,D_TAX,Change in Sales Tax Payable,Operating,55924,CASH_FLOW-00000301
+2024-04,D_DEF,Change in Deferred Revenue,Operating,	 0  ,CASH_FLOW-00000302
+2024-04,CFO,Cash Flow from Operating Activities,Subtotal,138658,CASH_FLOW-00000303
+2024-04,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000304
+2024-04,CFF,Equity Financing,Financing,0,CASH_FLOW-00000305
+2024-04,NET_CF,Net Change in Cash,Total,138658,CASH_FLOW-00000306
+2024-04,BEG_CASH,Beginning Cash,Reconciliation,190951973,CASH_FLOW-00000307
+2024-04,END_CASH,Ending Cash,Reconciliation,191090631,CASH_FLOW-00000308
+2024-05,NI,Net Income,Operating,-1466,CASH_FLOW-00000309
+2024-05,DEPR,Depreciation Add-back,Operating,27113,CASH_FLOW-00000310
+2024-05,D_AR,Change in Accounts Receivable,Operating,-673354,CASH_FLOW-00000311
+2024-05,D_TAX,Change in Sales Tax Payable,Operating,55981,CASH_FLOW-00000312
+2024-05,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000313
+2024-05,CFO,Cash Flow from Operating Activities,Subtotal,-591726,CASH_FLOW-00000314
+2024-05,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000315
+2024-05,CFF,Equity Financing,Financing,0,CASH_FLOW-00000316
+2024-05,CFF,Equity Financing,Financing,0,CASH_FLOW-DUP-00000316
+2024-05,NET_CF,Net Change in Cash,Total,-591726,CASH_FLOW-00000317
+2024-05,BEG_CASH,Beginning Cash,Reconciliation,191090631,CASH_FLOW-00000318
+2024-05,END_CASH,Ending Cash,Reconciliation,190498905,CASH_FLOW-00000319
+2024-06,NI,Net Income,Operating,46272,CASH_FLOW-00000320
+2024-06,DEPR,Depreciation Add-back,Operating,NaN,CASH_FLOW-00000321
+2024-06,D_AR,Change in Accounts Receivable,Operating,599190,CASH_FLOW-00000322
+2024-06,D_TAX,Change in Sales Tax Payable,Operating,56964,CASH_FLOW-00000323
+2024-06,D_DEF,Change in Deferred Revenue,Operating,$0.00,CASH_FLOW-00000324
+2024-06,CFO,Cash Flow from Operating Activities,Subtotal,728786,CASH_FLOW-00000325
+2024-06,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000326
+2024-06,CFF,Equity Financing,Financing,0,CASH_FLOW-00000327
+2024-06,NET_CF,Net Change in Cash,Total,728786,CASH_FLOW-00000328
+2024-06,BEG_CASH,Beginning Cash,Reconciliation,-190498905,CASH_FLOW-00000329
+2024-06,END_CASH,Ending Cash,Reconciliation,191227691,CASH_FLOW-00000330
+2024-07,NI,Net Income,Operating,-22464,CASH_FLOW-00000331
+2024-07,DEPR,Depreciation Add-back,Operating,33961,CASH_FLOW-00000332
+2024-07,D_AR,Change in Accounts Receivable,Operating,64200,CASH_FLOW-00000333
+2024-07,D_TAX,Change in Sales Tax Payable,Operating,56719,CASH_FLOW-00000334
+2024-07,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000335
+2024-07,CFO,Cash Flow from Operating Activities,Subtotal,132416,CASH_FLOW-00000336
+2024-07,CFI,Capital Expenditures,Investing,-300000,CASH_FLOW-00000337
+2024-07,CFF,Equity Financing,Financing,0,CASH_FLOW-00000338
+2024-07,NET_CF,Net Change in Cash,Total,-167584,CASH_FLOW-00000339
+2024-07,BEG_CASH,Beginning Cash,Reconciliation,191227691,CASH_FLOW-00000340
+2024-07,END_CASH,Ending Cash,Reconciliation,191060107,CASH_FLOW-00000341
+2024-08,NI,Net Income,Operating,48205,CASH_FLOW-00000342
+2024-08,DEPR,Depreciation Add-back,Operating,33018,CASH_FLOW-00000343
+2024-08,D_AR,Change in Accounts Receivable,Operating,-142721,CASH_FLOW-00000344
+2024-08,D_TAX,Change in Sales Tax Payable,Operating,57456,CASH_FLOW-00000345
+2024-08,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000346
+2024-08,CFO,Cash Flow from Operating Activities,Subtotal,-4042,CASH_FLOW-00000347
+2024-08,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000348
+2024-08,CFF,Equity Financing,Financing,0,CASH_FLOW-00000349
+2024-08,NET_CF,Net Change in Cash,Total,-4042,CASH_FLOW-00000350
+2024-08,BEG_CASH,Beginning Cash,Reconciliation,191060107,CASH_FLOW-00000351
+2024-08,END_CASH,Ending Cash,Reconciliation,191056065,CASH_FLOW-00000352
+2024-09,NI,Net Income,Operating,4471,CASH_FLOW-00000353
+FY24-Q3,DEPR,Depreciation Add-back,Operating,32101,CASH_FLOW-00000354
+2024-09,D_AR,Change in Accounts Receivable,Operating,	 -628083  ,CASH_FLOW-00000355
+2024-09,D_TAX,Change in Sales Tax Payable,Operating,58094,CASH_FLOW-00000356
+2024-09,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000357
+2024-09,CFO,Cash Flow from Operating Activities,Subtotal,-533461,CASH_FLOW-00000358
+2024-09,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000359
+2024-09,CFF,Equity Financing,Financing,0,CASH_FLOW-00000360
+2024-09,NET_CF,Net Change in Cash,Total,-533461,CASH_FLOW-00000361
+2024-09,BEG_CASH,Beginning Cash,Reconciliation,192966626,CASH_FLOW-00000362
+2024-09,END_CASH,Ending Cash,Reconciliation,190522604,CASH_FLOW-00000363
+2024-09,END_CASH,Ending Cash,Reconciliation,190522604,CASH_FLOW-DUP-00000363
+2024-10,NI,Net Income,Operating,34436,CASH_FLOW-00000364
+2024-10,DEPR,Depreciation Add-back,Operating,31209,CASH_FLOW-00000365
+2024-10,D_AR,Change in Accounts Receivable,Operating,624564,CASH_FLOW-00000366
+2024-10,D_TAX,Change in Sales Tax Payable,Operating,67945,CASH_FLOW-00000367
+2024-10,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000368
+2024-10,CFO,Cash Flow from Operating Activities,Subtotal,758154,CASH_FLOW-00000369
+2024-10,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000370
+2024-10,CFF,Equity Financing,Financing,0,CASH_FLOW-00000371
+2024-10,NET_CF,Net Change in Cash,Total,758154,CASH_FLOW-00000372
+2024-10,BEG_CASH,Beginning Cash,Reconciliation,190522604,CASH_FLOW-00000373
+2024-10,BEG_CASH,Beginning Cash,Reconciliation,190522604,CASH_FLOW-DUP-00000373
+2024-10,END_CASH,Ending Cash,Reconciliation,191280758,CASH_FLOW-00000374
+2024-10,END_CASH,Ending Cash,Reconciliation,191280858,CASH_FLOW-DUP-00000374
+2024-11,NI,Net Income,Operating,-39656,CASH_FLOW-00000375
+2024-11,DEPR,Depreciation Add-back,Operating,30342,CASH_FLOW-00000376
+2024-11,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000377
+2024-11,D_TAX,Change in Sales Tax Payable,Operating,68712,CASH_FLOW-00000378
+2024-11,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000379
+2024-11,CFO,Cash Flow from Operating Activities,Subtotal,inf,CASH_FLOW-00000380
+2024-11,CFI,Capital Expenditures,Investing,N/A,CASH_FLOW-00000381
+2024-11,CFF,Equity Financing,Financing,0,CASH_FLOW-00000382
+2024-11,NET_CF,Net Change in Cash,Total,58718,CASH_FLOW-00000383
+2024-11,BEG_CASH,Beginning Cash,Reconciliation,191280758,CASH_FLOW-00000384
+2024-11,END_CASH,Ending Cash,Reconciliation,191339476,CASH_FLOW-00000385
+2024-12,NI,Net Income,Operating,33415,CASH_FLOW-00000386
+2024-12,DEPR,Depreciation Add-back,Operating,29499,CASH_FLOW-00000387
+2024-12,D_AR,Change in Accounts Receivable,Operating,0,CASH_FLOW-00000388
+2024-12,D_TAX,Change in Sales Tax Payable,Operating,60643,CASH_FLOW-00000389
+2024-12,D_DEF,Change in Deferred Revenue,Operating,0,CASH_FLOW-00000390
+2024-12,CFO,Cash Flow from Operating Activities,Subtotal,N/A,CASH_FLOW-00000391
+2024-12,CFI,Capital Expenditures,Investing,0,CASH_FLOW-00000392
+2024-12,CFF,Equity Financing,Financing,0,CASH_FLOW-00000393
+2024-12,NET_CF,Net Change in Cash,Total,"1235,57",CASH_FLOW-00000394
+2024-12,BEG_CASH,Beginning Cash,Reconciliation,191339476,CASH_FLOW-00000395
+2024-12,END_CASH,Ending Cash,Reconciliation,191463033,CASH_FLOW-00000396

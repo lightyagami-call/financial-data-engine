@@ -1,0 +1,122 @@
+{
+  "environment": "1 vCPU sandbox, Python 3.12, Polars 2.1.0, CSV input",
+  "chaos": [
+    {
+      "defect": "unbalanced",
+      "trials": 15,
+      "flagged": 15,
+      "cosmetic_identical_books": null,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "unknown_account",
+      "trials": 15,
+      "flagged": 15,
+      "cosmetic_identical_books": null,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "bad_date",
+      "trials": 15,
+      "flagged": 15,
+      "cosmetic_identical_books": null,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "sign_flip",
+      "trials": 15,
+      "flagged": 15,
+      "cosmetic_identical_books": null,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "duplicate_entry",
+      "trials": 15,
+      "flagged": 15,
+      "cosmetic_identical_books": null,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "truncated",
+      "trials": 15,
+      "flagged": 15,
+      "cosmetic_identical_books": null,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "text_money",
+      "trials": 15,
+      "flagged": null,
+      "cosmetic_identical_books": 15,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "shuffled",
+      "trials": 15,
+      "flagged": null,
+      "cosmetic_identical_books": 15,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "blank_rows",
+      "trials": 15,
+      "flagged": null,
+      "cosmetic_identical_books": 15,
+      "silent_corruption": 0
+    },
+    {
+      "defect": "shifted_header",
+      "trials": 15,
+      "flagged": null,
+      "cosmetic_identical_books": 15,
+      "silent_corruption": 0
+    }
+  ],
+  "chaos_trials_per_defect": 15,
+  "scale": [
+    {
+      "lines": 10001,
+      "entries": 3638,
+      "seconds": 0.66,
+      "lines_per_s": 15233,
+      "peak_rss_mb": 95,
+      "gate": "PASS_WITH_WARNINGS",
+      "books_exact": true,
+      "journal_rows": 10001,
+      "identity_ok": true
+    },
+    {
+      "lines": 50003,
+      "entries": 18171,
+      "seconds": 0.98,
+      "lines_per_s": 50926,
+      "peak_rss_mb": 143,
+      "gate": "PASS_WITH_WARNINGS",
+      "books_exact": true,
+      "journal_rows": 50003,
+      "identity_ok": true
+    },
+    {
+      "lines": 200002,
+      "entries": 72665,
+      "seconds": 4.35,
+      "lines_per_s": 45986,
+      "peak_rss_mb": 342,
+      "gate": "PASS_WITH_WARNINGS",
+      "books_exact": true,
+      "journal_rows": 200002,
+      "identity_ok": true
+    },
+    {
+      "lines": 1000000,
+      "entries": 363454,
+      "seconds": 21.51,
+      "lines_per_s": 46485,
+      "peak_rss_mb": 1425,
+      "gate": "PASS_WITH_WARNINGS",
+      "books_exact": true,
+      "journal_rows": 1000000,
+      "identity_ok": true
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "version": "1.0.0",
+  "source": "coca_cola_pnl_v10",
+  "accounts": [
+    {
+      "code": "4000",
+      "name": "Revenue",
+      "aliases": [
+        "Sales",
+        "NET OPERATING REVENUES"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue"
+    },
+    {
+      "code": "5000",
+      "name": "Cost of Goods Sold",
+      "aliases": [
+        "COGS",
+        "Cost of goods sold"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "5100",
+      "name": "Gross Profit",
+      "aliases": [
+        "Gross Profit"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "6000",
+      "name": "Selling, General & Administrative",
+      "aliases": [
+        "Selling, general and administrative expenses",
+        "Selling, general",
+        "Selling, genera"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6100",
+      "name": "Other Operating Expenses",
+      "aliases": [
+        "Other operating",
+        "Other operating charges"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "6200",
+      "name": "Operating Income",
+      "aliases": [
+        "Operating Income"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "7000",
+      "name": "Interest Income",
+      "aliases": [
+        "Interest income"
+      ],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "7100",
+      "name": "Interest Expense",
+      "aliases": [
+        "Interest expense"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "7200",
+      "name": "Equity Income",
+      "aliases": [
+        "Equity income",
+        "Equity income (loss)",
+        "Equity income (loss) - net"
+      ],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "7300",
+      "name": "Other Income",
+      "aliases": [
+        "Other income",
+        "Other income (loss)",
+        "Other income (loss) - net"
+      ],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "7400",
+      "name": "Income Before Tax",
+      "aliases": [
+        "Income before income taxes",
+        "Income before i"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "8100",
+      "name": "Income Taxes",
+      "aliases": [
+        "Income taxes"
+      ],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "9000",
+      "name": "Consolidated Net Income",
+      "aliases": [
+        "CONSOLIDATED NET INCOME"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "9100",
+      "name": "Noncontrolling Interest",
+      "aliases": [
+        "Less: Net income attributable to noncontrolling in",
+        "Less: Net income attributable to noncontrolling interests"
+      ],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "9200",
+      "name": "Net Income - Continuing Ops",
+      "aliases": [
+        "Net income from continuing operations"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "9300",
+      "name": "Discontinued Operations",
+      "aliases": [
+        "Income (Loss) from Discontinued Operations, Net of",
+        "Income (Loss) from Discontinued Operations",
+        "Income (Loss) from Discontinued Operations, Net of Tax, Incl",
+        "Income (Loss) from Discontinued Operations, Net of Tax, Including Port",
+        "Income (Loss) from Discontinued Operations, Net of Tax, Including Portion",
+        "Income (Loss) from Discontinued Operations, Net of Tax, Including Portion(s)",
+        "Income (Loss) from Discontinued Operations, Net of Tax, Including Portion attributable",
+        "Income (Loss) from Discontinued",
+        "Income (Loss) from Discontinued Operations, Net of Tax, Including Portion Attributable to Noncontrolling Interest",
+        "DISCONTINUED OPERATIONS"
+      ],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "9400",
+      "name": "Net Income Attributable",
+      "aliases": [
+        "NET INCOME ATTRIBUTABLE TO SHAREOWNERS",
+        "NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA",
+        "NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMP",
+        "NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY",
+        "NET INCOME ATTRIBUTABLE",
+        "NET INCOME ATTR"
+      ],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    }
+  ],
+  "rules": [
+    {
+      "pattern": "^income.*discontinued",
+      "code": "9300"
+    },
+    {
+      "pattern": "^discontinued\\s*operations",
+      "code": "9300"
+    },
+    {
+      "pattern": "^net\\s*income\\s*attributable",
+      "code": "9400"
+    },
+    {
+      "pattern": "^less:?\\s*net\\s*income\\s*attributable",
+      "code": "9100"
+    },
+    {
+      "pattern": "^net\\s*income\\s*from\\s*continuing",
+      "code": "9200"
+    },
+    {
+      "pattern": "^consolidated\\s*net\\s*income",
+      "code": "9000"
+    },
+    {
+      "pattern": "^income\\s*\\(loss\\)\\s*from",
+      "code": "9300"
+    }
+  ]
+}

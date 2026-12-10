@@ -1,0 +1,159 @@
+Account,Period,Amount
+NET OPERATING REVENUES,2009-12-31,30990000000
+NET OPERATING REVENUES,2010-12-31,35119000000
+NET OPERATING REVENUES,2011-12-31,46542000000
+NET OPERATING REVENUES,2012-12-31,48017000000
+NET OPERATING REVENUES,2013-12-31,46854000000
+NET OPERATING REVENUES,2014-12-31,45998000000
+NET OPERATING REVENUES,2015-12-31,44294000000
+NET OPERATING REVENUES,2016-12-31,41863000000
+NET OPERATING REVENUES,2017-12-31,35410000000
+NET OPERATING REVENUES,2018-12-31,31856000000
+Cost of goods sold,2009-12-31,11088000000
+Cost of goods sold,2010-12-31,12693000000
+Cost of goods sold,2011-12-31,18215000000
+Cost of goods sold,2012-12-31,19053000000
+Cost of goods sold,2013-12-31,18421000000
+Cost of goods sold,2014-12-31,17889000000
+Cost of goods sold,2015-12-31,17482000000
+Cost of goods sold,2016-12-31,16465000000
+Cost of goods sold,2017-12-31,13255000000
+Cost of goods sold,2018-12-31,11770000000
+Gross Profit,2009-12-31,19902000000
+Gross Profit,2010-12-31,22426000000
+Gross Profit,2011-12-31,28327000000
+Gross Profit,2012-12-31,28964000000
+Gross Profit,2013-12-31,28433000000
+Gross Profit,2014-12-31,28109000000
+Gross Profit,2015-12-31,26812000000
+Gross Profit,2016-12-31,25398000000
+Gross Profit,2017-12-31,22155000000
+Gross Profit,2018-12-31,20086000000
+"Selling, general and administrative expenses",2009-12-31,11358000000
+"Selling, general and administrative expenses",2010-12-31,13194000000
+"Selling, general and administrative expenses",2011-12-31,17422000000
+"Selling, general and administrative expenses",2012-12-31,17738000000
+"Selling, general and administrative expenses",2013-12-31,17310000000
+"Selling, general and administrative expenses",2014-12-31,17218000000
+"Selling, general and administrative expenses",2015-12-31,16427000000
+"Selling, general and administrative expenses",2016-12-31,15262000000
+"Selling, general and administrative expenses",2017-12-31,12654000000
+"Selling, general and administrative expenses",2018-12-31,10307000000
+Other operating charges,2009-12-31,313000000
+Other operating charges,2010-12-31,819000000
+Other operating charges,2011-12-31,732000000
+Other operating charges,2012-12-31,447000000
+Other operating charges,2013-12-31,895000000
+Other operating charges,2014-12-31,1183000000
+Other operating charges,2015-12-31,1657000000
+Other operating charges,2016-12-31,1510000000
+Other operating charges,2017-12-31,1902000000
+Other operating charges,2018-12-31,1079000000
+Operating Income,2009-12-31,8231000000
+Operating Income,2010-12-31,8413000000
+Operating Income,2011-12-31,10173000000
+Operating Income,2012-12-31,10779000000
+Operating Income,2013-12-31,10228000000
+Operating Income,2014-12-31,9708000000
+Operating Income,2015-12-31,8728000000
+Operating Income,2016-12-31,8626000000
+Operating Income,2017-12-31,7599000000
+Operating Income,2018-12-31,8700000000
+Interest income,2009-12-31,249000000
+Interest income,2010-12-31,317000000
+Interest income,2011-12-31,483000000
+Interest income,2012-12-31,471000000
+Interest income,2013-12-31,534000000
+Interest income,2014-12-31,594000000
+Interest income,2015-12-31,613000000
+Interest income,2016-12-31,642000000
+Interest income,2017-12-31,677000000
+Interest income,2018-12-31,682000000
+Interest expense,2009-12-31,355000000
+Interest expense,2010-12-31,733000000
+Interest expense,2011-12-31,417000000
+Interest expense,2012-12-31,397000000
+Interest expense,2013-12-31,463000000
+Interest expense,2014-12-31,483000000
+Interest expense,2015-12-31,856000000
+Interest expense,2016-12-31,733000000
+Interest expense,2017-12-31,841000000
+Interest expense,2018-12-31,919000000
+Equity income (loss) - net,2009-12-31,781000000
+Equity income (loss) - net,2010-12-31,1025000000
+Equity income (loss) - net,2011-12-31,690000000
+Equity income (loss) - net,2012-12-31,819000000
+Equity income (loss) - net,2013-12-31,602000000
+Equity income (loss) - net,2014-12-31,769000000
+Equity income (loss) - net,2015-12-31,489000000
+Equity income (loss) - net,2016-12-31,835000000
+Equity income (loss) - net,2017-12-31,1071000000
+Equity income (loss) - net,2018-12-31,1008000000
+Other income (loss) - net,2009-12-31,40000000
+Other income (loss) - net,2010-12-31,5185000000
+Other income (loss) - net,2011-12-31,529000000
+Other income (loss) - net,2012-12-31,137000000
+Other income (loss) - net,2013-12-31,576000000
+Other income (loss) - net,2014-12-31,-1263000000
+Other income (loss) - net,2015-12-31,631000000
+Other income (loss) - net,2016-12-31,-1234000000
+Other income (loss) - net,2017-12-31,-1764000000
+Other income (loss) - net,2018-12-31,-1121000000
+Income before income taxes,2009-12-31,8946000000
+Income before income taxes,2010-12-31,14207000000
+Income before income taxes,2011-12-31,11458000000
+Income before income taxes,2012-12-31,11809000000
+Income before income taxes,2013-12-31,11477000000
+Income before income taxes,2014-12-31,9325000000
+Income before income taxes,2015-12-31,9605000000
+Income before income taxes,2016-12-31,8136000000
+Income before income taxes,2017-12-31,6742000000
+Income before income taxes,2018-12-31,8350000000
+Income taxes,2009-12-31,2040000000
+Income taxes,2010-12-31,2370000000
+Income taxes,2011-12-31,2812000000
+Income taxes,2012-12-31,2723000000
+Income taxes,2013-12-31,2851000000
+Income taxes,2014-12-31,2201000000
+Income taxes,2015-12-31,2239000000
+Income taxes,2016-12-31,1586000000
+Income taxes,2017-12-31,5560000000
+Income taxes,2018-12-31,1623000000
+CONSOLIDATED NET INCOME,2009-12-31,6906000000
+CONSOLIDATED NET INCOME,2010-12-31,11837000000
+CONSOLIDATED NET INCOME,2011-12-31,8646000000
+CONSOLIDATED NET INCOME,2012-12-31,9086000000
+CONSOLIDATED NET INCOME,2013-12-31,8626000000
+CONSOLIDATED NET INCOME,2014-12-31,7124000000
+CONSOLIDATED NET INCOME,2015-12-31,7366000000
+CONSOLIDATED NET INCOME,2016-12-31,6550000000
+CONSOLIDATED NET INCOME,2017-12-31,1283000000
+CONSOLIDATED NET INCOME,2018-12-31,6476000000
+Less: Net income attributable to noncontrolling interests,2009-12-31,82000000
+Less: Net income attributable to noncontrolling interests,2010-12-31,50000000
+Less: Net income attributable to noncontrolling interests,2011-12-31,62000000
+Less: Net income attributable to noncontrolling interests,2012-12-31,67000000
+Less: Net income attributable to noncontrolling interests,2013-12-31,42000000
+Less: Net income attributable to noncontrolling interests,2014-12-31,26000000
+Less: Net income attributable to noncontrolling interests,2015-12-31,15000000
+Less: Net income attributable to noncontrolling interests,2016-12-31,23000000
+Less: Net income attributable to noncontrolling interests,2017-12-31,35000000
+Less: Net income attributable to noncontrolling interests,2018-12-31,42000000
+Net income from continuing operations,2015-12-31,7366000000
+Net income from continuing operations,2016-12-31,6550000000
+Net income from continuing operations,2017-12-31,1182000000
+Net income from continuing operations,2018-12-31,6727000000
+"Income (Loss) from Discontinued Operations, Net of Tax, Including Portion Attributable to Noncontrolling Interest",2015-12-31,0
+"Income (Loss) from Discontinued Operations, Net of Tax, Including Portion Attributable to Noncontrolling Interest",2016-12-31,0
+"Income (Loss) from Discontinued Operations, Net of Tax, Including Portion Attributable to Noncontrolling Interest",2017-12-31,101000000
+"Income (Loss) from Discontinued Operations, Net of Tax, Including Portion Attributable to Noncontrolling Interest",2018-12-31,-251000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2009-12-31,6824000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2010-12-31,11787000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2011-12-31,8584000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2012-12-31,9019000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2013-12-31,8584000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2014-12-31,7098000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2015-12-31,7351000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2016-12-31,6527000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2017-12-31,1248000000
+NET INCOME ATTRIBUTABLE TO SHAREOWNERS OF THE COCA-COLA COMPANY,2018-12-31,6434000000

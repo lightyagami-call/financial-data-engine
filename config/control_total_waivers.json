@@ -1,0 +1,16 @@
+[
+  {
+    "file": "finch_000",
+    "identifier": "row 39 code 924",
+    "reason": "Source TOTAL column = 0, but programs sum to 333. Real source data quality issue (HUD filing inconsistency).",
+    "reviewed_by": "adesh",
+    "reviewed_at": "2026-11-04"
+  },
+  {
+    "file": "finch_000",
+    "identifier": "row 105 code 1000",
+    "reason": "Source 1000 = 92,826 includes 333 from code 924, but TOTAL column of 924 = 0. Cascading inconsistency from same source issue.",
+    "reviewed_by": "adesh",
+    "reviewed_at": "2026-11-04"
+  }
+]

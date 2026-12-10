@@ -1,0 +1,4 @@
+credit_note_id,invoice_id,customer_id,month,credit_note_date,currency,subtotal_minor,tax_minor,total_minor,subtotal_usd_minor,tax_usd_minor,total_usd_minor,reason,row_uid
+CN-0000001,INV-0000003,CUST-00004,2022-03,2022-03-14,GBP,1400,280,1680,1757,351,2108,Service Credit,CREDIT_NOTES-00000001
+CN-0000002,INV-0000054,CUST-00003,2023-12,2023-12-11,EUR,14700,2940,17640,15415,3083,18498,Service Credit,CREDIT_NOTES-00000002
+CN-0000003,INV-0000073,CUST-00004,2023-12,11/12/2023,USD,99200,7936,107136,99200,7936,107136,Service Credit,CREDIT_NOTES-00000003

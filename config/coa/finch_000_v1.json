@@ -1,0 +1,311 @@
+{
+  "version": "2.0.0-finch",
+  "source": "finch_000",
+  "accounts": [
+    {
+      "code": "700",
+      "name": "TOTAL REVENUE",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "703",
+      "name": "Net tenant rental revenue",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue"
+    },
+    {
+      "code": "705",
+      "name": "Total tenant revenue",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "706",
+      "name": "HUD PHA operating grants",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue"
+    },
+    {
+      "code": "706.1",
+      "name": "Capital Grants",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue"
+    },
+    {
+      "code": "711",
+      "name": "Investment income - unrestricted",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue"
+    },
+    {
+      "code": "715",
+      "name": "Other revenue",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "revenue"
+    },
+    {
+      "code": "900",
+      "name": "TOTAL EXPENSES",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "911",
+      "name": "Administrative salaries",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "912",
+      "name": "Auditing fees",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "915",
+      "name": "Employee benefit contributions- administrative",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "916",
+      "name": "Other operating- administrative",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "924",
+      "name": "Tenant services - other",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "931",
+      "name": "Water",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "932",
+      "name": "Electricity",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "938",
+      "name": "Other utilities expense",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "941",
+      "name": "Ordinary maintenance and operations - labor",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "942",
+      "name": "Ordinary maintenance and operations - materials & other",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "943",
+      "name": "Ordinary maintenance and operations - contract costs",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "945",
+      "name": "Employee benefit contributions- ordinary maintenance",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "961",
+      "name": "Insurance premiums",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "963",
+      "name": "Payments in lieu of taxes",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "964",
+      "name": "Bad debt - tenant rents",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "969",
+      "name": "TOTAL OPERATING EXPENSES",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "970",
+      "name": "EXCESSS OPERATING REVENUE OVER OPERATING EXPENSES",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "971",
+      "name": "Extraordinary maintenance",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "973",
+      "name": "Housing assistance payments",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "974",
+      "name": "Depreciation expense",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit",
+      "account_class": "expense"
+    },
+    {
+      "code": "1000",
+      "name": "EXCESS (DEFICIENCY) OF TOTAL REVENUE OVER (UNDER) TOTAL EXPENSES",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "1001",
+      "name": "Operating transfers in",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "1002",
+      "name": "Operating transfers out",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "1010",
+      "name": "TOTAL OTHER FINANCING SOURCES (USES)",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "1103",
+      "name": "Beginning equity",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "1104",
+      "name": "Prior period adjustments, equity transfers and correction of errors",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "1113",
+      "name": "Maximum annual contributions commitment (per ACC)",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "1115",
+      "name": "Contingency reserve, ACC program reserve",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "1116",
+      "name": "Total annual contributions available",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit",
+      "account_class": "subtotal"
+    },
+    {
+      "code": "1120",
+      "name": "Unit months available",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "1121",
+      "name": "Number of unit months leased",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    }
+  ],
+  "rules": []
+}

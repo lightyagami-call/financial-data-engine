@@ -1,0 +1,10 @@
+{"event": "run_start", "run_id": "apple_cf_v1", "ts": "2026-11-09T21:06:47.250905+00:00"}
+{"event": "stage_start", "stage": "read", "ts": "2026-11-09T21:06:47.251188+00:00"}
+{"event": "stage_end", "stage": "read", "elapsed_ms": 15.0, "rows_in": 0, "rows_out": 60, "detail": {}, "ts": "2026-11-09T21:06:47.266197+00:00"}
+{"event": "stage_start", "stage": "clean", "ts": "2026-11-09T21:06:47.266322+00:00"}
+{"event": "stage_end", "stage": "clean", "elapsed_ms": 20.91, "rows_in": 60, "rows_out": 60, "detail": {"fixes": 0}, "ts": "2026-11-09T21:06:47.287239+00:00"}
+{"event": "stage_start", "stage": "map", "ts": "2026-11-09T21:06:47.294963+00:00"}
+{"event": "stage_end", "stage": "map", "elapsed_ms": 0.1, "rows_in": 60, "rows_out": 60, "detail": {}, "ts": "2026-11-09T21:06:47.295064+00:00"}
+{"event": "stage_start", "stage": "validate", "ts": "2026-11-09T21:06:47.295818+00:00"}
+{"event": "stage_end", "stage": "validate", "elapsed_ms": 37.43, "rows_in": 60, "rows_out": 60, "detail": {}, "ts": "2026-11-09T21:06:47.333248+00:00"}
+{"event": "run_end", "run_id": "apple_cf_v1", "elapsed_ms": 100.98, "gate": "PASS", "ts": "2026-11-09T21:06:47.351884+00:00"}

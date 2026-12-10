@@ -1,0 +1,299 @@
+[
+  {
+    "source_label": "111",
+    "account_code": "111",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "111",
+    "account_code": "111",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "112",
+    "account_code": "112",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "114",
+    "account_code": "114",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "115",
+    "account_code": "115",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "121",
+    "account_code": "121",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "125",
+    "account_code": "125",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "125",
+    "account_code": "125",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "126",
+    "account_code": "126",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "126.1",
+    "account_code": "126.1",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "129",
+    "account_code": "129",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "131",
+    "account_code": "131",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "131",
+    "account_code": "131",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "142",
+    "account_code": "142",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "144",
+    "account_code": "144",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "161",
+    "account_code": "161",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "162",
+    "account_code": "162",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "164",
+    "account_code": "164",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "164",
+    "account_code": "164",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "166",
+    "account_code": "166",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "166",
+    "account_code": "166",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "167",
+    "account_code": "167",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "321",
+    "account_code": "321",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "331",
+    "account_code": "331",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "333",
+    "account_code": "333",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "341",
+    "account_code": "341",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "342",
+    "account_code": "342",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "342",
+    "account_code": "342",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "347",
+    "account_code": "347",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "504",
+    "account_code": "504",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "504",
+    "account_code": "504",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "512.1",
+    "account_code": "512.1",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "512.1",
+    "account_code": "512.1",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  }
+]

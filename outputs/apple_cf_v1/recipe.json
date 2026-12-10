@@ -1,0 +1,542 @@
+[
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_OP",
+    "account_code": "CF_OP",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_INV",
+    "account_code": "CF_INV",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_FIN",
+    "account_code": "CF_FIN",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_NET",
+    "account_code": "CF_NET",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_BEG",
+    "account_code": "CF_BEG",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "CF_END",
+    "account_code": "CF_END",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  }
+]

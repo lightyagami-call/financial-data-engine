@@ -1,0 +1,4 @@
+row_uid,row_id,is_dirty,noop,severity_tier,bug_types,affected_fields,duplicate_of_row_id
+CREDIT_NOTES-00000001,CN-0000001,1,0,standard,"[""undetectable_by_rule""]","[{""field"": ""customer_id"", ""raw_value"": ""CUST-00004"", ""clean_value"": ""CUST-00001"", ""repairable_by_evidence"": false, ""which_evidence"": ""none (valid-looking customer_id swap)""}]",
+CREDIT_NOTES-00000002,CN-0000002,0,0,none,[],[],
+CREDIT_NOTES-00000003,CN-0000003,1,0,frequent,"[""mixed_date_formats""]","[{""field"": ""credit_note_date"", ""raw_value"": ""11/12/2023"", ""clean_value"": ""2023-12-11"", ""repairable_by_evidence"": true, ""which_evidence"": ""separator rule (slash=DMY, dash=MDY)""}]",

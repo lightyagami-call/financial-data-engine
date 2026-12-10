@@ -1,0 +1,107 @@
+[
+  {
+    "case_id": "triage_001_ref_error",
+    "agent": "triage",
+    "description": "#REF! label → data_quality",
+    "category": "typical",
+    "input": {
+      "quarantine_rows": [
+        {"source_label": "#REF!", "method": "unresolved", "reason": "unresolved"}
+      ]
+    },
+    "expected": {"issue_types": ["data_quality"]}
+  },
+  {
+    "case_id": "triage_002_high_fuzzy",
+    "agent": "triage",
+    "description": "Revenu with fuzzy 0.92 → mapping_miss",
+    "category": "typical",
+    "input": {
+      "quarantine_rows": [
+        {"source_label": "Revenu", "method": "fuzzy", "top_candidate": "4000",
+         "top_score": 0.92, "reason": "needs_approval"}
+      ]
+    },
+    "expected": {"issue_types": ["mapping_miss"]}
+  },
+  {
+    "case_id": "triage_003_low_fuzzy",
+    "agent": "triage",
+    "description": "HUD PHA grants fuzzy 0.42 → mapping_miss",
+    "category": "typical",
+    "input": {
+      "quarantine_rows": [
+        {"source_label": "HUD PHA grants", "method": "unresolved",
+         "top_candidate": "4000", "top_score": 0.42, "reason": "unresolved"}
+      ]
+    },
+    "expected": {"issue_types": ["mapping_miss"]}
+  },
+  {
+    "case_id": "triage_004_engine_bug",
+    "agent": "triage",
+    "description": "Exception in trace → engine_bug",
+    "category": "edge_case",
+    "input": {
+      "quarantine_rows": [
+        {"source_label": "Revenue", "method": "unresolved", "reason": "unresolved"}
+      ],
+      "trace_events": [
+        {"event": "stage_fail", "stage": "map", "current_row": 1,
+         "exception": {"type": "KeyError", "msg": "703.0"}}
+      ]
+    },
+    "expected": {"issue_types": ["engine_bug"]}
+  },
+  {
+    "case_id": "triage_005_ambiguous_llm",
+    "agent": "triage",
+    "description": "Ambiguous label → LLM classifies (any valid type)",
+    "category": "typical",
+    "input": {
+      "quarantine_rows": [
+        {"source_label": "Miscellaneous adjustment to consolidated reserve",
+         "method": "unresolved", "top_candidate": "7300", "top_score": 0.55,
+         "reason": "unresolved"}
+      ]
+    },
+    "expected": {},
+    "tolerance": {"allow_any_type": true, "llm_used": true},
+    "tags": ["llm"]
+  },
+  {
+    "case_id": "triage_006_empty",
+    "agent": "triage",
+    "description": "Empty quarantine → zero entries",
+    "category": "edge_case",
+    "input": {"quarantine_rows": []},
+    "expected": {"empty": true}
+  },
+  {
+    "case_id": "triage_007_whitespace_label",
+    "agent": "triage",
+    "description": "Whitespace-only label → data_quality",
+    "category": "edge_case",
+    "input": {
+      "quarantine_rows": [
+        {"source_label": "   ", "method": "unresolved", "reason": "unresolved"}
+      ]
+    },
+    "expected": {"issue_types": ["data_quality"]}
+  },
+  {
+    "case_id": "triage_008_mixed",
+    "agent": "triage",
+    "description": "3 rows: 2 data_quality + 1 mapping_miss",
+    "category": "typical",
+    "input": {
+      "quarantine_rows": [
+        {"source_label": "#REF!", "method": "unresolved", "reason": "unresolved"},
+        {"source_label": "#N/A", "method": "unresolved", "reason": "unresolved"},
+        {"source_label": "Revenu", "method": "fuzzy", "top_candidate": "4000",
+         "top_score": 0.92, "reason": "needs_approval"}
+      ]
+    },
+    "expected": {"issue_types": ["data_quality", "data_quality", "mapping_miss"]}
+  }
+]

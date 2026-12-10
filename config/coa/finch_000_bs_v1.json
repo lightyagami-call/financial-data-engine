@@ -1,0 +1,207 @@
+{
+  "version": "1.0.0-finch_000_bs",
+  "source": "finch_000_balance_sheet",
+  "accounts": [
+    {
+      "code": "111",
+      "name": "Cash - unrestricted",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "112",
+      "name": "Cash - restricted - modernization and development",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "114",
+      "name": "Cash - tenant security deposits",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "115",
+      "name": "Cash - restricted for payment of current liability",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "121",
+      "name": "Accounts receivable - PHA projects",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "125",
+      "name": "Accounts receivable - miscellaneous",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "126",
+      "name": "Accounts receivable- tenants - dwelling rents",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "126.1",
+      "name": "Allowance for doubtful accounts - dwelling rents",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "contra"
+    },
+    {
+      "code": "129",
+      "name": "Accrued interest receivable",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "131",
+      "name": "Investments - unrestricted",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "142",
+      "name": "Prepaid expenses and other assets",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "144",
+      "name": "Interprogram - due from",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "161",
+      "name": "Land",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "162",
+      "name": "Buildings",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "164",
+      "name": "Furniture, equipment & machinery - administration",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "166",
+      "name": "Accumulated depreciation",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "contra"
+    },
+    {
+      "code": "167",
+      "name": "Construction in progress",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "debit",
+      "account_class": "asset"
+    },
+    {
+      "code": "321",
+      "name": "Accrued wage/payroll taxes payable",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability"
+    },
+    {
+      "code": "331",
+      "name": "Accounts payable - HUD PHA programs",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability"
+    },
+    {
+      "code": "333",
+      "name": "Accounts payable - other government",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability"
+    },
+    {
+      "code": "341",
+      "name": "Tenant security deposits",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability"
+    },
+    {
+      "code": "342",
+      "name": "Deferred revenues",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability"
+    },
+    {
+      "code": "347",
+      "name": "Inter-program - due to",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "liability"
+    },
+    {
+      "code": "504",
+      "name": "Net HUD PHA contributions",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "equity"
+    },
+    {
+      "code": "512.1",
+      "name": "Unrestricted Net Assets",
+      "aliases": [],
+      "statement": "balance",
+      "normal_balance": "credit",
+      "account_class": "equity"
+    }
+  ],
+  "rules": []
+}

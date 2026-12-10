@@ -1,0 +1,112 @@
+{
+  "version": "1.0.0-finch_125",
+  "source": "finch_125_debt_flows",
+  "accounts": [
+    {
+      "code": "BILATERAL_AMORT",
+      "name": "Bilateral - AMORT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "BILATERAL_DISB",
+      "name": "Bilateral - DISB",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "BILATERAL_INT",
+      "name": "Bilateral - INT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "BONDHOLDERS_AMORT",
+      "name": "Bondholders - AMORT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "BONDHOLDERS_DISB",
+      "name": "Bondholders - DISB",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "BONDHOLDERS_INT",
+      "name": "Bondholders - INT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "COMMERCIAL_AMORT",
+      "name": "Commercial bank and other - AMORT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "COMMERCIAL_DISB",
+      "name": "Commercial bank and other - DISB",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "COMMERCIAL_INT",
+      "name": "Commercial bank and other - INT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "IMF_AMORT",
+      "name": "IMF - AMORT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "IMF_DISB",
+      "name": "IMF - DISB",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "IMF_INT",
+      "name": "IMF - INT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "MULTILATERAL_AMORT",
+      "name": "Multilateral - AMORT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    },
+    {
+      "code": "MULTILATERAL_DISB",
+      "name": "Multilateral - DISB",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "credit"
+    },
+    {
+      "code": "MULTILATERAL_INT",
+      "name": "Multilateral - INT",
+      "aliases": [],
+      "statement": "income",
+      "normal_balance": "debit"
+    }
+  ],
+  "rules": []
+}

@@ -1,0 +1,24 @@
+# G1: Waiver policy — what's waivable and under what constraints
+version: "1.0.0"
+
+waivable_checks:
+  cross_statement_cash:
+    allowed: true
+    requires_standard: true
+    max_years: 5
+    max_amount_pct: 5.0
+  cf_math:
+    allowed: true
+    requires_standard: true
+    max_years: 3
+    max_amount_pct: 3.0
+  balance_identity:
+    allowed: false
+    requires_standard: false
+    max_years: 0
+
+never_waivable:
+  - section_map
+  - coa_mapping
+  - fuzzy_matching
+  - balance_identity

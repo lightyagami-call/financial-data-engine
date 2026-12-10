@@ -1,0 +1,37 @@
+{
+  "checks_passed": {
+    "all_labels_resolved": true,
+    "ledger_has_rows": true,
+    "no_silent_drops": true,
+    "quarantine_below_threshold": true
+  },
+  "coa_version": "1.0.0",
+  "contract_version": "1.0.0",
+  "control_totals": [],
+  "data_provenance": "real_anonymized",
+  "engine_version": "0.1.0",
+  "grain": "ledger_line",
+  "input_hash": "46cbc474dc720d1f3b509ff2fef6650bc101fd8b627eb1b2f613ab3e1ce6a511",
+  "paths": {
+    "cell_fixes": "outputs/cocacola_pl_v10/cell_fixes.parquet",
+    "ledger": "outputs/cocacola_pl_v10/ledger.parquet",
+    "quarantine": "outputs/cocacola_pl_v10/quarantine.parquet",
+    "recipe": "outputs/cocacola_pl_v10/recipe.json"
+  },
+  "period_range": [
+    "2024-12-31",
+    "2024-12-31"
+  ],
+  "recipe_hash": "2bcc4236fff7d1aee1af97137e98497a901161845302324e99a461cb5432906a",
+  "row_counts": {
+    "blank": 0,
+    "detail": 158,
+    "quarantined": 0,
+    "raw": 159,
+    "title": 0,
+    "total": 0
+  },
+  "run_id": "cocacola_pl_v10",
+  "source_type": "pnl",
+  "supersedes_run_id": null
+}

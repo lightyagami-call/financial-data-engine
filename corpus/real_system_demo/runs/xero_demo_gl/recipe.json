@@ -1,0 +1,245 @@
+[
+  {
+    "source_label": "Accounts Payable",
+    "account_code": "2000",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Accounts Receivable",
+    "account_code": "1100",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Advertising",
+    "account_code": "6010",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Bank Fees",
+    "account_code": "6020",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Business Bank Account",
+    "account_code": "1000",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Cleaning",
+    "account_code": "6030",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Computer Equipment",
+    "account_code": "1500",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Consulting & Accounting",
+    "account_code": "6040",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Entertainment",
+    "account_code": "6050",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Freight & Courier",
+    "account_code": "6060",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "General Expenses",
+    "account_code": "6070",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Historical Adjustment",
+    "account_code": "3900",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Inventory",
+    "account_code": "1200",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Light, Power, Heating",
+    "account_code": "6080",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Motor Vehicle Expenses",
+    "account_code": "6090",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Office Equipment",
+    "account_code": "1510",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Office Expenses",
+    "account_code": "6100",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Printing & Stationery",
+    "account_code": "6110",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Purchases",
+    "account_code": "5000",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Rent",
+    "account_code": "6120",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Repairs and Maintenance",
+    "account_code": "6130",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Sales",
+    "account_code": "4000",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Sales Tax",
+    "account_code": "2200",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Telephone & Internet",
+    "account_code": "6140",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Tracking Transfers",
+    "account_code": "1300",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Travel - National",
+    "account_code": "6150",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "Unpaid Expense Claims",
+    "account_code": "2300",
+    "method": "alias",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": "2026-11-17",
+    "reviewer_signoff": false
+  }
+]

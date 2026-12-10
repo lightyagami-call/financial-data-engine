@@ -1,0 +1,1601 @@
+{
+  "run_id": "cocacola_pl_v10",
+  "cells": [
+    {
+      "source_row": 2,
+      "engine_value": 3099000000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 3,
+      "engine_value": 3511900000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 4,
+      "engine_value": 4654200000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 12,
+      "engine_value": 1108800000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 13,
+      "engine_value": 1269300000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 14,
+      "engine_value": 1821500000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 5,
+      "engine_value": 4801700000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 6,
+      "engine_value": 4685400000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 7,
+      "engine_value": 4599800000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 8,
+      "engine_value": 4429400000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 9,
+      "engine_value": 4186300000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 10,
+      "engine_value": 3541000000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 11,
+      "engine_value": 3185600000000.0,
+      "account_code": "4000",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:4000",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 15,
+      "engine_value": 1905300000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 22,
+      "engine_value": 1990200000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "account:5100",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 32,
+      "engine_value": 1135800000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 42,
+      "engine_value": 31300000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 52,
+      "engine_value": 823100000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 62,
+      "engine_value": 24900000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 72,
+      "engine_value": 35500000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 82,
+      "engine_value": 78100000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 92,
+      "engine_value": 4000000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "positive",
+        "account:7300",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 97,
+      "engine_value": -126300000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "negative",
+        "account:7300",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 102,
+      "engine_value": 894600000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 112,
+      "engine_value": 204000000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 122,
+      "engine_value": 690600000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 132,
+      "engine_value": 8200000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 142,
+      "engine_value": 736600000000.0,
+      "account_code": "9200",
+      "stratum": [
+        "positive",
+        "account:9200",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 146,
+      "engine_value": 0.0,
+      "account_code": "9300",
+      "stratum": [
+        "zero",
+        "account:9300",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 147,
+      "engine_value": 0.0,
+      "account_code": "9300",
+      "stratum": [
+        "zero",
+        "account:9300",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 150,
+      "engine_value": 682400000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2009-12-31"
+      ]
+    },
+    {
+      "source_row": 16,
+      "engine_value": 1842100000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 24,
+      "engine_value": 2832700000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:5100",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 23,
+      "engine_value": 2242600000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "account:5100",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 34,
+      "engine_value": 1742200000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 25,
+      "engine_value": 2896400000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:5100",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 26,
+      "engine_value": 2843300000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:5100",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 17,
+      "engine_value": 1788900000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 18,
+      "engine_value": 1748200000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 19,
+      "engine_value": 1646500000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 20,
+      "engine_value": 1325500000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 21,
+      "engine_value": 1177000000000.0,
+      "account_code": "5000",
+      "stratum": [
+        "positive",
+        "account:5000",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 27,
+      "engine_value": 2810900000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:5100",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 33,
+      "engine_value": 1319400000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 43,
+      "engine_value": 81900000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 53,
+      "engine_value": 841300000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 63,
+      "engine_value": 31700000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 73,
+      "engine_value": 73300000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 83,
+      "engine_value": 102500000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 93,
+      "engine_value": 518500000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "positive",
+        "account:7300",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 99,
+      "engine_value": -123400000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "negative",
+        "account:7300",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 103,
+      "engine_value": 1420700000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 113,
+      "engine_value": 237000000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 123,
+      "engine_value": 1183700000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 133,
+      "engine_value": 5000000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 143,
+      "engine_value": 655000000000.0,
+      "account_code": "9200",
+      "stratum": [
+        "positive",
+        "account:9200",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 148,
+      "engine_value": 10100000000.0,
+      "account_code": "9300",
+      "stratum": [
+        "positive",
+        "account:9300",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 151,
+      "engine_value": 1178700000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2010-12-31"
+      ]
+    },
+    {
+      "source_row": 28,
+      "engine_value": 2681200000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:5100",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 29,
+      "engine_value": 2539800000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "high_magnitude",
+        "account:5100",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 44,
+      "engine_value": 73200000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 35,
+      "engine_value": 1773800000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 36,
+      "engine_value": 1731000000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 37,
+      "engine_value": 1721800000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 38,
+      "engine_value": 1642700000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 39,
+      "engine_value": 1526200000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 30,
+      "engine_value": 2215500000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "account:5100",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 31,
+      "engine_value": 2008600000000.0,
+      "account_code": "5100",
+      "stratum": [
+        "positive",
+        "account:5100",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 40,
+      "engine_value": 1265400000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 45,
+      "engine_value": 44700000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 54,
+      "engine_value": 1017300000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 64,
+      "engine_value": 48300000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 74,
+      "engine_value": 41700000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 84,
+      "engine_value": 69000000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 94,
+      "engine_value": 52900000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "positive",
+        "account:7300",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 100,
+      "engine_value": -176400000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "negative",
+        "account:7300",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 104,
+      "engine_value": 1145800000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 114,
+      "engine_value": 281200000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 124,
+      "engine_value": 864600000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 134,
+      "engine_value": 6200000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 144,
+      "engine_value": 118200000000.0,
+      "account_code": "9200",
+      "stratum": [
+        "positive",
+        "account:9200",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 149,
+      "engine_value": -25100000000.0,
+      "account_code": "9300",
+      "stratum": [
+        "negative",
+        "account:9300",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 152,
+      "engine_value": 858400000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2011-12-31"
+      ]
+    },
+    {
+      "source_row": 41,
+      "engine_value": 1030700000000.0,
+      "account_code": "6000",
+      "stratum": [
+        "positive",
+        "account:6000",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 55,
+      "engine_value": 1077900000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 46,
+      "engine_value": 89500000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 47,
+      "engine_value": 118300000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 48,
+      "engine_value": 165700000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 49,
+      "engine_value": 151000000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 50,
+      "engine_value": 190200000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 51,
+      "engine_value": 107900000000.0,
+      "account_code": "6100",
+      "stratum": [
+        "positive",
+        "account:6100",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 56,
+      "engine_value": 1022800000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 65,
+      "engine_value": 47100000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 75,
+      "engine_value": 39700000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 85,
+      "engine_value": 81900000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 95,
+      "engine_value": 13700000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "positive",
+        "account:7300",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 101,
+      "engine_value": -112100000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "negative",
+        "account:7300",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 105,
+      "engine_value": 1180900000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 115,
+      "engine_value": 272300000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 125,
+      "engine_value": 908600000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 135,
+      "engine_value": 6700000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 145,
+      "engine_value": 672700000000.0,
+      "account_code": "9200",
+      "stratum": [
+        "positive",
+        "account:9200",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 153,
+      "engine_value": 901900000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2012-12-31"
+      ]
+    },
+    {
+      "source_row": 57,
+      "engine_value": 970800000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 66,
+      "engine_value": 53400000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 67,
+      "engine_value": 59400000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 58,
+      "engine_value": 872800000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 59,
+      "engine_value": 862600000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 60,
+      "engine_value": 759900000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 61,
+      "engine_value": 870000000000.0,
+      "account_code": "6200",
+      "stratum": [
+        "positive",
+        "account:6200",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 68,
+      "engine_value": 61300000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 76,
+      "engine_value": 46300000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 86,
+      "engine_value": 60200000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 96,
+      "engine_value": 57600000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "positive",
+        "account:7300",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 106,
+      "engine_value": 1147700000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 116,
+      "engine_value": 285100000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 126,
+      "engine_value": 862600000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 136,
+      "engine_value": 4200000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 154,
+      "engine_value": 858400000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2013-12-31"
+      ]
+    },
+    {
+      "source_row": 69,
+      "engine_value": 64200000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 77,
+      "engine_value": 48300000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 78,
+      "engine_value": 85600000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 79,
+      "engine_value": 73300000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 70,
+      "engine_value": 67700000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 71,
+      "engine_value": 68200000000.0,
+      "account_code": "7000",
+      "stratum": [
+        "positive",
+        "account:7000",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 80,
+      "engine_value": 84100000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 87,
+      "engine_value": 76900000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 98,
+      "engine_value": 63100000000.0,
+      "account_code": "7300",
+      "stratum": [
+        "positive",
+        "account:7300",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 107,
+      "engine_value": 932500000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 117,
+      "engine_value": 220100000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 127,
+      "engine_value": 712400000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 137,
+      "engine_value": 2600000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 155,
+      "engine_value": 709800000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2014-12-31"
+      ]
+    },
+    {
+      "source_row": 81,
+      "engine_value": 91900000000.0,
+      "account_code": "7100",
+      "stratum": [
+        "positive",
+        "account:7100",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 88,
+      "engine_value": 48900000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 89,
+      "engine_value": 83500000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 90,
+      "engine_value": 107100000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 91,
+      "engine_value": 100800000000.0,
+      "account_code": "7200",
+      "stratum": [
+        "positive",
+        "account:7200",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 108,
+      "engine_value": 960500000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 118,
+      "engine_value": 223900000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 128,
+      "engine_value": 736600000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 138,
+      "engine_value": 1500000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 156,
+      "engine_value": 735100000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2015-12-31"
+      ]
+    },
+    {
+      "source_row": 109,
+      "engine_value": 813600000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 119,
+      "engine_value": 158600000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 110,
+      "engine_value": 674200000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 111,
+      "engine_value": 835000000000.0,
+      "account_code": "7400",
+      "stratum": [
+        "positive",
+        "account:7400",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 120,
+      "engine_value": 556000000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 129,
+      "engine_value": 655000000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 139,
+      "engine_value": 2300000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 157,
+      "engine_value": 652700000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2016-12-31"
+      ]
+    },
+    {
+      "source_row": 121,
+      "engine_value": 162300000000.0,
+      "account_code": "8100",
+      "stratum": [
+        "positive",
+        "account:8100",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 130,
+      "engine_value": 128300000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 131,
+      "engine_value": 647600000000.0,
+      "account_code": "9000",
+      "stratum": [
+        "positive",
+        "account:9000",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 140,
+      "engine_value": 3500000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 158,
+      "engine_value": 124800000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2017-12-31"
+      ]
+    },
+    {
+      "source_row": 141,
+      "engine_value": 4200000000.0,
+      "account_code": "9100",
+      "stratum": [
+        "positive",
+        "account:9100",
+        "period:2018-12-31"
+      ]
+    },
+    {
+      "source_row": 159,
+      "engine_value": 643400000000.0,
+      "account_code": "9400",
+      "stratum": [
+        "positive",
+        "account:9400",
+        "period:2018-12-31"
+      ]
+    }
+  ]
+}

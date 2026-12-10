@@ -1,0 +1,407 @@
+[
+  {
+    "source_label": "MULTILATERAL_DISB",
+    "account_code": "MULTILATERAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_AMORT",
+    "account_code": "MULTILATERAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_INT",
+    "account_code": "MULTILATERAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_DISB",
+    "account_code": "MULTILATERAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_AMORT",
+    "account_code": "MULTILATERAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_INT",
+    "account_code": "MULTILATERAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_DISB",
+    "account_code": "MULTILATERAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_AMORT",
+    "account_code": "MULTILATERAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "MULTILATERAL_INT",
+    "account_code": "MULTILATERAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_DISB",
+    "account_code": "IMF_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_AMORT",
+    "account_code": "IMF_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_INT",
+    "account_code": "IMF_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_DISB",
+    "account_code": "IMF_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_AMORT",
+    "account_code": "IMF_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_INT",
+    "account_code": "IMF_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_DISB",
+    "account_code": "IMF_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_AMORT",
+    "account_code": "IMF_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "IMF_INT",
+    "account_code": "IMF_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_DISB",
+    "account_code": "BILATERAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_AMORT",
+    "account_code": "BILATERAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_INT",
+    "account_code": "BILATERAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_DISB",
+    "account_code": "BILATERAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_AMORT",
+    "account_code": "BILATERAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_INT",
+    "account_code": "BILATERAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_DISB",
+    "account_code": "BILATERAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_AMORT",
+    "account_code": "BILATERAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BILATERAL_INT",
+    "account_code": "BILATERAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_DISB",
+    "account_code": "COMMERCIAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_AMORT",
+    "account_code": "COMMERCIAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_INT",
+    "account_code": "COMMERCIAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_DISB",
+    "account_code": "COMMERCIAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_AMORT",
+    "account_code": "COMMERCIAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_INT",
+    "account_code": "COMMERCIAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_DISB",
+    "account_code": "COMMERCIAL_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_AMORT",
+    "account_code": "COMMERCIAL_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "COMMERCIAL_INT",
+    "account_code": "COMMERCIAL_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_DISB",
+    "account_code": "BONDHOLDERS_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_AMORT",
+    "account_code": "BONDHOLDERS_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_INT",
+    "account_code": "BONDHOLDERS_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_DISB",
+    "account_code": "BONDHOLDERS_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_AMORT",
+    "account_code": "BONDHOLDERS_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_INT",
+    "account_code": "BONDHOLDERS_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_DISB",
+    "account_code": "BONDHOLDERS_DISB",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_AMORT",
+    "account_code": "BONDHOLDERS_AMORT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  },
+  {
+    "source_label": "BONDHOLDERS_INT",
+    "account_code": "BONDHOLDERS_INT",
+    "method": "code",
+    "score": 1.0,
+    "approver": null,
+    "approved_at": null,
+    "reviewer_signoff": false
+  }
+]

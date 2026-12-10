@@ -1,0 +1,200 @@
+[
+  {
+    "case_id": "diag_001_ale_fail",
+    "agent": "diagnostician",
+    "description": "A=L+E fail \u2192 LLM diagnoses, evidence required",
+    "input": {
+      "check_type": "bs",
+      "section_map": {
+        "111": "asset",
+        "321": "liability",
+        "512": "equity"
+      },
+      "ledger_rows": [
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "321",
+          "amount_minor": 30000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "512",
+          "amount_minor": 60000,
+          "measure_type": "balance"
+        }
+      ]
+    },
+    "expected": {
+      "min_confidence": 0.5,
+      "must_have_evidence": true
+    },
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "case_id": "diag_002_cf_fail",
+    "agent": "diagnostician",
+    "description": "CF math fail \u2192 LLM diagnosis",
+    "input": {
+      "check_type": "cf",
+      "ledger_rows": [
+        {
+          "account_code": "CF_OP",
+          "amount_minor": 100000
+        },
+        {
+          "account_code": "CF_INV",
+          "amount_minor": -30000
+        },
+        {
+          "account_code": "CF_FIN",
+          "amount_minor": -20000
+        },
+        {
+          "account_code": "CF_NET",
+          "amount_minor": 40000
+        }
+      ]
+    },
+    "expected": {
+      "min_confidence": 0.5,
+      "must_have_evidence": true
+    },
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "case_id": "diag_003_empty_ledger",
+    "agent": "diagnostician",
+    "description": "Empty ledger \u2192 Guardian facts=None \u2192 DiagnosisFailure(empty_input)",
+    "input": {
+      "check_type": "pnl",
+      "ledger_rows": []
+    },
+    "expected": {
+      "expect_failure": true,
+      "failure_reason": "empty_input"
+    },
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "case_id": "diag_004_ale_fail_large",
+    "agent": "diagnostician",
+    "description": "Large A=L+E diff \u2192 high confidence diagnosis",
+    "input": {
+      "check_type": "bs",
+      "section_map": {
+        "111": "asset",
+        "321": "liability",
+        "512": "equity"
+      },
+      "ledger_rows": [
+        {
+          "account_code": "111",
+          "amount_minor": 1000000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "321",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "512",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        }
+      ]
+    },
+    "expected": {
+      "min_confidence": 0.6,
+      "must_have_evidence": true
+    },
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "case_id": "diag_005_cf_fail_sign",
+    "agent": "diagnostician",
+    "description": "CF sign flip \u2192 diagnosis mentions sign/magnitude",
+    "input": {
+      "check_type": "cf",
+      "ledger_rows": [
+        {
+          "account_code": "CF_OP",
+          "amount_minor": 100000
+        },
+        {
+          "account_code": "CF_INV",
+          "amount_minor": -30000
+        },
+        {
+          "account_code": "CF_FIN",
+          "amount_minor": -20000
+        },
+        {
+          "account_code": "CF_NET",
+          "amount_minor": -50000
+        }
+      ]
+    },
+    "expected": {
+      "min_confidence": 0.5,
+      "must_have_evidence": true
+    },
+    "tags": [
+      "llm"
+    ]
+  },
+  {
+    "case_id": "diag_006_schema_evidence",
+    "agent": "diagnostician",
+    "description": "Diagnosis always has >=1 evidence (schema enforced)",
+    "input": {
+      "check_type": "bs",
+      "section_map": {
+        "111": "asset",
+        "321": "liability",
+        "512": "equity"
+      },
+      "ledger_rows": [
+        {
+          "account_code": "111",
+          "amount_minor": 100000
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000
+        }
+      ]
+    },
+    "expected": {
+      "min_confidence": 0.3,
+      "must_have_evidence": true
+    },
+    "tags": [
+      "llm"
+    ]
+  }
+]

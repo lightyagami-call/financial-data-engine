@@ -1,0 +1,73 @@
+[
+  {
+    "case_id": "coa_001_all_exact",
+    "agent": "coa_drafter",
+    "description": "All known labels → 100% deterministic match",
+    "input": {"labels": ["Sales", "COGS", "Revenue", "Gross Profit"]},
+    "expected": {"total": 4, "resolved_count": 4, "status": "draft"}
+  },
+  {
+    "case_id": "coa_002_empty_labels",
+    "agent": "coa_drafter",
+    "description": "Empty labels list → empty draft",
+    "input": {"labels": []},
+    "expected": {"total": 0, "status": "draft"}
+  },
+  {
+    "case_id": "coa_003_dedup",
+    "agent": "coa_drafter",
+    "description": "Duplicate labels deduped",
+    "input": {"labels": ["Sales", "Sales", "Revenue", "Revenue"]},
+    "expected": {"total": 2, "resolved_count": 2}
+  },
+  {
+    "case_id": "coa_004_status_draft",
+    "agent": "coa_drafter",
+    "description": "Draft status never 'approved' (requires human)",
+    "input": {"labels": ["Sales"]},
+    "expected": {"status": "draft"}
+  },
+  {
+    "case_id": "coa_005_cross_domain_llm",
+    "agent": "coa_drafter",
+    "description": "HUD labels against Coca-Cola COA → semantic verify rejects hallucination",
+    "input": {
+      "labels": [
+        "Net tenant rental revenue",
+        "HUD PHA operating grants",
+        "Capital Grants",
+        "Other government grants"
+      ]
+    },
+    "expected": {"total": 4, "min_unresolved": 2},
+    "tolerance": {"llm_used": true},
+    "tags": ["llm"]
+  },
+  {
+    "case_id": "coa_006_all_codes_valid",
+    "agent": "coa_drafter",
+    "description": "LLM can never invent codes not in reference COA",
+    "input": {
+      "labels": ["Completely Random Unknown Label That Does Not Exist"]
+    },
+    "expected": {"total": 1, "all_codes_valid": true},
+    "tolerance": {"llm_used": true},
+    "tags": ["llm"]
+  },
+  {
+    "case_id": "coa_007_mixed_known_unknown",
+    "agent": "coa_drafter",
+    "description": "Mix: 1 known + 1 unknown label",
+    "input": {"labels": ["Sales", "Weird Made Up Line Item"]},
+    "expected": {"total": 2, "min_resolved": 1},
+    "tolerance": {"llm_used": true},
+    "tags": ["llm"]
+  },
+  {
+    "case_id": "coa_008_whitespace_trimmed",
+    "agent": "coa_drafter",
+    "description": "Whitespace-only labels filtered",
+    "input": {"labels": ["  ", "", "Sales"]},
+    "expected": {"total": 1, "resolved_count": 1}
+  }
+]

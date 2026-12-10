@@ -1,0 +1,397 @@
+[
+  {
+    "case_id": "guardian_001_pass_balanced",
+    "agent": "guardian",
+    "description": "Balanced A=L+E on 12 rows (above min_rows=5)",
+    "category": "typical",
+    "input": {
+      "check_type": "bs",
+      "section_map": {
+        "111": "asset",
+        "321": "liability",
+        "512": "equity"
+      },
+      "ledger_rows": [
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance",
+          "source_row": 10
+        },
+        {
+          "account_code": "321",
+          "amount_minor": 40000,
+          "measure_type": "balance",
+          "source_row": 11
+        },
+        {
+          "account_code": "512",
+          "amount_minor": 60000,
+          "measure_type": "balance",
+          "source_row": 12
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance",
+          "source_row": 10
+        },
+        {
+          "account_code": "321",
+          "amount_minor": 40000,
+          "measure_type": "balance",
+          "source_row": 11
+        },
+        {
+          "account_code": "512",
+          "amount_minor": 60000,
+          "measure_type": "balance",
+          "source_row": 12
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance",
+          "source_row": 10
+        },
+        {
+          "account_code": "321",
+          "amount_minor": 40000,
+          "measure_type": "balance",
+          "source_row": 11
+        },
+        {
+          "account_code": "512",
+          "amount_minor": 60000,
+          "measure_type": "balance",
+          "source_row": 12
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance",
+          "source_row": 10
+        },
+        {
+          "account_code": "321",
+          "amount_minor": 40000,
+          "measure_type": "balance",
+          "source_row": 11
+        },
+        {
+          "account_code": "512",
+          "amount_minor": 60000,
+          "measure_type": "balance",
+          "source_row": 12
+        }
+      ]
+    },
+    "expected": {
+      "verdict": "PASS",
+      "failed_checks": []
+    }
+  },
+  {
+    "case_id": "guardian_002_fail_ale",
+    "agent": "guardian",
+    "description": "A != L+E by 10k (30+30 != 100)",
+    "category": "typical",
+    "input": {
+      "check_type": "bs",
+      "section_map": {
+        "111": "asset",
+        "321": "liability",
+        "512": "equity"
+      },
+      "ledger_rows": [
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "321",
+          "amount_minor": 30000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "512",
+          "amount_minor": 60000,
+          "measure_type": "balance"
+        }
+      ]
+    },
+    "expected": {
+      "verdict": "FAIL",
+      "failed_checks": [
+        "A=L+E"
+      ]
+    }
+  },
+  {
+    "case_id": "guardian_003_fail_cf_math",
+    "agent": "guardian",
+    "description": "Op+Inv+Fin != Net",
+    "category": "typical",
+    "input": {
+      "check_type": "cf",
+      "ledger_rows": [
+        {
+          "account_code": "CF_OP",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "CF_INV",
+          "amount_minor": -30000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "CF_FIN",
+          "amount_minor": -20000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "CF_NET",
+          "amount_minor": 40000,
+          "measure_type": "flow"
+        }
+      ]
+    },
+    "expected": {
+      "verdict": "FAIL",
+      "failed_checks": [
+        "CF Math"
+      ]
+    }
+  },
+  {
+    "case_id": "guardian_004_pass_cf_math",
+    "agent": "guardian",
+    "description": "Op+Inv+Fin = Net (50000) on 12 rows",
+    "category": "typical",
+    "input": {
+      "check_type": "cf",
+      "ledger_rows": [
+        {
+          "account_code": "CF_OP",
+          "amount_minor": 100000,
+          "measure_type": "flow",
+          "source_row": 9
+        },
+        {
+          "account_code": "CF_INV",
+          "amount_minor": -30000,
+          "measure_type": "flow",
+          "source_row": 10
+        },
+        {
+          "account_code": "CF_FIN",
+          "amount_minor": -20000,
+          "measure_type": "flow",
+          "source_row": 11
+        },
+        {
+          "account_code": "CF_NET",
+          "amount_minor": 50000,
+          "measure_type": "flow",
+          "source_row": 12
+        },
+        {
+          "account_code": "CF_OP",
+          "amount_minor": 100000,
+          "measure_type": "flow",
+          "source_row": 9
+        },
+        {
+          "account_code": "CF_INV",
+          "amount_minor": -30000,
+          "measure_type": "flow",
+          "source_row": 10
+        },
+        {
+          "account_code": "CF_FIN",
+          "amount_minor": -20000,
+          "measure_type": "flow",
+          "source_row": 11
+        },
+        {
+          "account_code": "CF_NET",
+          "amount_minor": 50000,
+          "measure_type": "flow",
+          "source_row": 12
+        },
+        {
+          "account_code": "CF_OP",
+          "amount_minor": 100000,
+          "measure_type": "flow",
+          "source_row": 9
+        },
+        {
+          "account_code": "CF_INV",
+          "amount_minor": -30000,
+          "measure_type": "flow",
+          "source_row": 10
+        },
+        {
+          "account_code": "CF_FIN",
+          "amount_minor": -20000,
+          "measure_type": "flow",
+          "source_row": 11
+        },
+        {
+          "account_code": "CF_NET",
+          "amount_minor": 50000,
+          "measure_type": "flow",
+          "source_row": 12
+        }
+      ]
+    },
+    "expected": {
+      "verdict": "PASS",
+      "failed_checks": []
+    }
+  },
+  {
+    "case_id": "guardian_005_fail_empty",
+    "agent": "guardian",
+    "description": "Empty ledger \u2192 FAIL",
+    "category": "edge_case",
+    "input": {
+      "check_type": "pnl",
+      "ledger_rows": []
+    },
+    "expected": {
+      "verdict": "FAIL",
+      "failed_checks": [
+        "coverage"
+      ]
+    }
+  },
+  {
+    "case_id": "guardian_006_warn_low_rows",
+    "agent": "guardian",
+    "description": "1 row \u2192 WARN (below min_rows=5)",
+    "category": "edge_case",
+    "input": {
+      "check_type": "pnl",
+      "ledger_rows": [
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        }
+      ]
+    },
+    "expected": {
+      "verdict": "WARN",
+      "failed_checks": []
+    }
+  },
+  {
+    "case_id": "guardian_007_pass_pnl_clean",
+    "agent": "guardian",
+    "description": "P&L, 10 rows, clean pass",
+    "category": "typical",
+    "input": {
+      "check_type": "pnl",
+      "ledger_rows": [
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        },
+        {
+          "account_code": "4000",
+          "amount_minor": 100000,
+          "measure_type": "flow"
+        }
+      ]
+    },
+    "expected": {
+      "verdict": "PASS",
+      "failed_checks": []
+    }
+  },
+  {
+    "case_id": "guardian_008_warn_no_section_map",
+    "agent": "guardian",
+    "description": "BS without section_map \u2192 A=L+E skipped (WARN, not FAIL)",
+    "category": "edge_case",
+    "input": {
+      "check_type": "bs",
+      "section_map": null,
+      "ledger_rows": [
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        },
+        {
+          "account_code": "111",
+          "amount_minor": 100000,
+          "measure_type": "balance"
+        }
+      ]
+    },
+    "expected": {
+      "verdict": "WARN",
+      "failed_checks": []
+    }
+  }
+]

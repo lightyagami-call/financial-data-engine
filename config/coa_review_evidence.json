@@ -1,0 +1,612 @@
+{
+  "review_date": "2026-11-03T19:15:27.522523+00:00",
+  "reviewer": "adesh",
+  "method": "automated validation + manual spot-check",
+  "total_accounts": 71,
+  "total_rules": 7,
+  "all_valid": true,
+  "coa_reviews": [
+    {
+      "coa_file": "config/coa/coca_cola_v1.json",
+      "version": "1.0.0",
+      "source": "coca_cola_pnl_v10",
+      "accounts_reviewed": 17,
+      "rules_reviewed": 7,
+      "checks_passed": true,
+      "issues": [],
+      "account_details": [
+        {
+          "code": "4000",
+          "name": "Revenue",
+          "aliases": 2,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "5000",
+          "name": "Cost of Goods Sold",
+          "aliases": 2,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "5100",
+          "name": "Gross Profit",
+          "aliases": 1,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "6000",
+          "name": "Selling, General & Administrative",
+          "aliases": 3,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "6100",
+          "name": "Other Operating Expenses",
+          "aliases": 2,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "6200",
+          "name": "Operating Income",
+          "aliases": 1,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "7000",
+          "name": "Interest Income",
+          "aliases": 1,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "7100",
+          "name": "Interest Expense",
+          "aliases": 1,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "7200",
+          "name": "Equity Income",
+          "aliases": 3,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "7300",
+          "name": "Other Income",
+          "aliases": 3,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "7400",
+          "name": "Income Before Tax",
+          "aliases": 2,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "8100",
+          "name": "Income Taxes",
+          "aliases": 1,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "9000",
+          "name": "Consolidated Net Income",
+          "aliases": 1,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "9100",
+          "name": "Noncontrolling Interest",
+          "aliases": 2,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "9200",
+          "name": "Net Income - Continuing Ops",
+          "aliases": 1,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "9300",
+          "name": "Discontinued Operations",
+          "aliases": 10,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "9400",
+          "name": "Net Income Attributable",
+          "aliases": 6,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        }
+      ]
+    },
+    {
+      "coa_file": "config/coa/finch_000_v1.json",
+      "version": "2.0.0-finch",
+      "source": "finch_000",
+      "accounts_reviewed": 39,
+      "rules_reviewed": 0,
+      "checks_passed": true,
+      "issues": [],
+      "account_details": [
+        {
+          "code": "700",
+          "name": "TOTAL REVENUE",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "703",
+          "name": "Net tenant rental revenue",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "705",
+          "name": "Total tenant revenue",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "706",
+          "name": "HUD PHA operating grants",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "706.1",
+          "name": "Capital Grants",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "711",
+          "name": "Investment income - unrestricted",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "715",
+          "name": "Other revenue",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "900",
+          "name": "TOTAL EXPENSES",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "911",
+          "name": "Administrative salaries",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "912",
+          "name": "Auditing fees",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "915",
+          "name": "Employee benefit contributions- administrative",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "916",
+          "name": "Other operating- administrative",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "924",
+          "name": "Tenant services - other",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "931",
+          "name": "Water",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "932",
+          "name": "Electricity",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "938",
+          "name": "Other utilities expense",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "941",
+          "name": "Ordinary maintenance and operations - labor",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "942",
+          "name": "Ordinary maintenance and operations - materials & other",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "943",
+          "name": "Ordinary maintenance and operations - contract costs",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "945",
+          "name": "Employee benefit contributions- ordinary maintenance",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "961",
+          "name": "Insurance premiums",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "963",
+          "name": "Payments in lieu of taxes",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "964",
+          "name": "Bad debt - tenant rents",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "969",
+          "name": "TOTAL OPERATING EXPENSES",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "970",
+          "name": "EXCESSS OPERATING REVENUE OVER OPERATING EXPENSES",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "971",
+          "name": "Extraordinary maintenance",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "973",
+          "name": "Housing assistance payments",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "974",
+          "name": "Depreciation expense",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "1000",
+          "name": "EXCESS (DEFICIENCY) OF TOTAL REVENUE OVER (UNDER) TOTAL EXPENSES",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1001",
+          "name": "Operating transfers in",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1002",
+          "name": "Operating transfers out",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1010",
+          "name": "TOTAL OTHER FINANCING SOURCES (USES)",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1103",
+          "name": "Beginning equity",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1104",
+          "name": "Prior period adjustments, equity transfers and correction of errors",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1113",
+          "name": "Maximum annual contributions commitment (per ACC)",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1115",
+          "name": "Contingency reserve, ACC program reserve",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1116",
+          "name": "Total annual contributions available",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1120",
+          "name": "Unit months available",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "1121",
+          "name": "Number of unit months leased",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        }
+      ]
+    },
+    {
+      "coa_file": "config/coa/finch_125_v1.json",
+      "version": "1.0.0-finch_125",
+      "source": "finch_125_debt_flows",
+      "accounts_reviewed": 15,
+      "rules_reviewed": 0,
+      "checks_passed": true,
+      "issues": [],
+      "account_details": [
+        {
+          "code": "BILATERAL_AMORT",
+          "name": "Bilateral - AMORT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "BILATERAL_DISB",
+          "name": "Bilateral - DISB",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "BILATERAL_INT",
+          "name": "Bilateral - INT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "BONDHOLDERS_AMORT",
+          "name": "Bondholders - AMORT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "BONDHOLDERS_DISB",
+          "name": "Bondholders - DISB",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "BONDHOLDERS_INT",
+          "name": "Bondholders - INT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "COMMERCIAL_AMORT",
+          "name": "Commercial bank and other - AMORT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "COMMERCIAL_DISB",
+          "name": "Commercial bank and other - DISB",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "COMMERCIAL_INT",
+          "name": "Commercial bank and other - INT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "IMF_AMORT",
+          "name": "IMF - AMORT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "IMF_DISB",
+          "name": "IMF - DISB",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "IMF_INT",
+          "name": "IMF - INT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "MULTILATERAL_AMORT",
+          "name": "Multilateral - AMORT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        },
+        {
+          "code": "MULTILATERAL_DISB",
+          "name": "Multilateral - DISB",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "credit",
+          "status": "valid"
+        },
+        {
+          "code": "MULTILATERAL_INT",
+          "name": "Multilateral - INT",
+          "aliases": 0,
+          "statement": "income",
+          "normal_balance": "debit",
+          "status": "valid"
+        }
+      ]
+    }
+  ],
+  "signoff": true
+}

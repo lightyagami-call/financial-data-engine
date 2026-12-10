@@ -1,0 +1,21 @@
+{
+  "run_id": "apple_cf_v1",
+  "entity": "APPLE_INC",
+  "period": "2025-09-30",
+  "scope": "single_period",
+  "periods_included": [
+    "2025-09-30"
+  ],
+  "provenance": "real_anonymized",
+  "numbers": {
+    "CF_OP": 11148200000000,
+    "CF_INV": 1519500000000,
+    "CF_FIN": -12068600000000,
+    "CF_NET": 599100000000,
+    "CF_BEG": 2994300000000,
+    "CF_END": 3593400000000
+  },
+  "row_count": 6,
+  "quarantine_count": 0,
+  "waivers_used": []
+}

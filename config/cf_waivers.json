@@ -1,0 +1,32 @@
+[
+  {
+    "year": 2019,
+    "reason": "ASU 2016-18 adoption (Q1 FY2019) — CF includes restricted cash, BS only shows unrestricted. Diff 1,380M = restricted cash held (not separately disclosed on BS face).",
+    "reviewed_by": "adesh",
+    "reviewed_at": "2026-11-05"
+  },
+  {
+    "year": 2020,
+    "reason": "ASU 2016-18 — CF-BS diff 1,773M = restricted cash.",
+    "reviewed_by": "adesh",
+    "reviewed_at": "2026-11-05"
+  },
+  {
+    "year": 2021,
+    "reason": "ASU 2016-18 — CF-BS diff 989M = restricted cash.",
+    "reviewed_by": "adesh",
+    "reviewed_at": "2026-11-05"
+  },
+  {
+    "year": 2022,
+    "reason": "ASU 2016-18 — CF-BS diff 1,331M = restricted cash.",
+    "reviewed_by": "adesh",
+    "reviewed_at": "2026-11-05"
+  },
+  {
+    "year": 2023,
+    "reason": "ASU 2016-18 — CF-BS diff 772M = restricted cash.",
+    "reviewed_by": "adesh",
+    "reviewed_at": "2026-11-05"
+  }
+]
